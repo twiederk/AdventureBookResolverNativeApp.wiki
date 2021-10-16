@@ -26,4 +26,5 @@
 * start project with Godot to display graph
   * allow to zoom in and out
   * allow to pan the camera
+  * load graph from file
 
