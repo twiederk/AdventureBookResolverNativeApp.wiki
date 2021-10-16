@@ -1,12 +1,10 @@
 # Requirements
 ## Business
-* don't use swipe to switch screens use tabs
-* Implement zooming
+
 
 
 
 ## Technical
-* move everything from misc folder to git hub
 
 
 
@@ -22,5 +20,10 @@
 
 
 # Ideas
-
+* don't use swipe to switch screens use tabs
+* Implement zooming
+* move everything from misc folder to git hub
+* start project with Godot to display graph
+  * allow to zoom in and out
+  * allow to pan the camera
 
