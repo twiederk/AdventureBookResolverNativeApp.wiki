@@ -5,7 +5,10 @@
 
 
 ## Technical
+* compile project
+* install app on emulator
 * update dependencies
+
 
 
 # ToDos
