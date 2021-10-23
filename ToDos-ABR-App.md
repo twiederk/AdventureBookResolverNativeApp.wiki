@@ -7,9 +7,10 @@
 
 
 ## Technical
-* update dependencies
-* remove jcenter
-  * update Koin
+* [DONE] update dependencies
+* [DONE] support Android 12
+* [DONE] remove dependency to jcenter
+* [DONE] update to Koin v3
 * replace nhaarman with mockito-kotlin
 
 
