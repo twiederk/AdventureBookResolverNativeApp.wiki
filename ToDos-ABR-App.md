@@ -8,6 +8,8 @@
 
 ## Technical
 * update dependencies
+* remove jcenter
+  * update Koin
 
 
 
