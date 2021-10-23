@@ -21,6 +21,7 @@
 
 
 # Ideas
+* Update to Koin v3
 * Motivations
   * Solve adventure box with a simple and easy to use tool
   * Render the graph of the book nicely
