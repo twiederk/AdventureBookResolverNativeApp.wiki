@@ -10,6 +10,7 @@
 * update dependencies
 * remove jcenter
   * update Koin
+* replace nhaarman with mockito-kotlin
 
 
 
