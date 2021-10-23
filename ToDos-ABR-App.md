@@ -1,10 +1,11 @@
 # Requirements
 ## Business
+* implement zooming
 
 
 
 ## Technical
-
+* update dependencies
 
 
 # ToDos
@@ -17,13 +18,17 @@
 
 
 # Ideas
+* Motivations
+  * Solve adventure box with a simple and easy to use tool
+  * Render the graph of the book nicely
+    * zoom
+    * pan
+    * everything is readable (numbers, nodes, transitions with text)
 * Bug: missing update of GraphPanel by closing EntryDialog with ok
 * Bug: app crashes if adding an action pointing to the same id like the current entry
 * Bug: current entry isn’t readable, because it is overdrawn by next entry
 * display transition text of current node
 * don't use swipe to switch screens use tabs
-* implement zooming
-* move everything from misc folder to git hub
 * start project with Godot to display graph
   * allow to zoom in and out
     * [Zooming with the mouse wheel · GDQuest](https://gdquest.com/tutorial/godot/2d/camera-zoom/)
