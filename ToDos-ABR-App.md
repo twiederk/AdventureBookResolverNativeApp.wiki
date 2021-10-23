@@ -1,6 +1,8 @@
 # Requirements
 ## Business
-* implement zooming
+* Bug: missing update of GraphPanel by closing EntryDialog with ok
+* Bug: app crashes if adding an action pointing to the same id like the current entry
+* Bug: current entry isn’t readable, because it is overdrawn by next entry
 
 
 
@@ -27,9 +29,7 @@
     * zoom
     * pan
     * everything is readable (numbers, nodes, transitions with text)
-* Bug: missing update of GraphPanel by closing EntryDialog with ok
-* Bug: app crashes if adding an action pointing to the same id like the current entry
-* Bug: current entry isn’t readable, because it is overdrawn by next entry
+* implement zooming
 * display transition text of current node
 * don't use swipe to switch screens use tabs
 * start project with Godot to display graph
