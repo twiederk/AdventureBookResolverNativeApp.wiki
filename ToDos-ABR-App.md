@@ -3,7 +3,6 @@
 
 
 
-
 ## Technical
 
 
@@ -12,14 +11,15 @@
 
 
 
-
-
 # Kow-How
-
+* Graphzeichnen: https://de.wikipedia.org/wiki/Graphzeichnen
 
 
 
 # Ideas
+* Bug: missing update of GraphPanel by closing EntryDialog with ok
+* Bug: app crashes if adding an action pointing to the same id like the current entry
+* Bug: current entry isn’t readable, because it is overdrawn by next entry
 * display transition text of current node
 * don't use swipe to switch screens use tabs
 * implement zooming
