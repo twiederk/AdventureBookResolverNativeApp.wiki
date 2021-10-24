@@ -25,6 +25,7 @@
 
 
 # Ideas
+* touch node on graph allows to change title of node
 * current entry isn’t readable, because it is overdrawn by next entry
 * implement zooming
 * display transition text of current node
