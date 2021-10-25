@@ -1,4 +1,14 @@
-# Version 4.3.0
+# Version 4.3.1 (25.10.2021)
+* Bug fix: missing update of GraphPanel by closing EntryDialog with ok
+* Bug fix: app crashes if adding an action pointing to the same id like the current entry
+* Updated dependencies
+* Added support for Android 12
+* Removed dependency to jcenter
+* Updated to Koin v3
+* Replaced nhaarman with mockito-kotlin
+
+
+# Version 4.3.0 (12.12.2020)
 * click on current entry opens EntryDialog
 * remove EntryPanel from EntryFragment
 * Bug: note get lost, because event to save note isn't fired
