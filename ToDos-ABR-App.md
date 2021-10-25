@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * touch node on graph allows to change title of node
-* zoom with slider
+* add zooming (50%, 100%, 200%)
 
 
 
