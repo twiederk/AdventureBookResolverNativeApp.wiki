@@ -12,6 +12,10 @@
 
 
 # ToDos
+* add zooming to BookRenderer
+* center must work with zoom
+* touch on node must work with zoom
+* pan must work with zoom
 
 
 
