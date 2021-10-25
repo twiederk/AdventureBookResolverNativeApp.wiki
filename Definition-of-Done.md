@@ -1,15 +1,12 @@
 ## Definition of Done
 * code analyse 
-  * Android 3 warnings
-    * GraphView.kt: Custom view 'GraphView' overrides 'onTouchEvent' but not 'performClick'
-    * AndroidManifest.xml: WRITE_EXTERNAL_STORAGE no longer provides write access when targeting Android 11+, even when using 'requestLegacyExternalStorage'
-    * AndroidManifest.xml: On SDK version 23 and up, your app data will be automatically backed up and restored on app install. Consider adding the attribute 'android:fullBackupContent' to specify an '@xml' resource which configures which files to backup. More info: https://developer.android.com/training/backup/autosyncapi.html
+  * Android 4 warnings
   * Proofreading 4 typos
 * all code changes committed
 * all unit and instrumentation tests are green
-* number of tests: 24 / 135
+* number of tests: 24 / 133
 * JUnit test coverage com.d20charactersheet.adventurebookresolver.nativeapp
-  * Class: 89% | Method: 83% | Line: 79%
+  * Class: 84% | Method: 71% | Line: 64%
 * squashed to one commit
 * merged into master branch!!!
 * released version from master branch (remove -SNAPSHOT in build.gradle(app))
