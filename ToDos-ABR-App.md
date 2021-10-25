@@ -15,8 +15,8 @@
 
 
 # ToDos
-* fix all unit tests
-* fix all instrumented tests
+* DoD
+* Release
 
 
 # Kow-How
