@@ -8,7 +8,6 @@
 
 ## Technical
 * [DONE] use -ktx libs (check gradle.build files)
-* use ArchUnit to check package dependencies
 
 
 
