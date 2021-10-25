@@ -3,7 +3,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc:
 
 = Architecture
-* use -ktx libs (check gradle.build files)
+* use tabs as headings for fragments (tabbed activity)
 * update html layout of graph fragment
 * The 'kotlin-android-extensions' Gradle plugin is deprecated. Please use this migration guide (https://goo.gle/kotlin-android-extensions-deprecation) to start working with View Binding (https://developer.android.com/topic/libraries/view-binding) and the 'kotlin-parcelize' plugin.
 * use Firebase Test Lab to test with "monkeys"
@@ -12,8 +12,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * update html layouts
 ** PlayerPanel: add content of InventoryFragment, remove BookPanel
 ** SolutionPanel: add BookPanel
-* use ArchUnit to check package dependencies
-* use tabs as headings for fragments (tabbed activity)
 * use same naming convention for all tests
 * improve test coverage of Logger, LogFragment, LogActivity
 * check layout of Titan Companion app
@@ -51,16 +49,13 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
-* touch node on graph allows to change title of node
+* display edge.label for next actions to line in Graph
 * current entry isn’t readable, because it is overdrawn by next entry
-* display whole map on one screen and allow to zoom in
-* zoom with slider
 * bug: center() calculates with different height, because of the soft keyboard
 * click on other entry => center on entry
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
 * move to new entry can open entry panel immediately => title of action could be title of new entry
 * display title and label only for current entry and next entries
-* display edge.label for next actions to line in Graph
 * sort entries with same depth by being part of path and then by visited/unvisited
 * frustum culling
 * reduce number of arguments of GraphEntry and GraphEdge constructor
