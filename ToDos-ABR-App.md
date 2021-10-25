@@ -20,7 +20,7 @@
 
 
 # Kow-How
-* [Mathematik (5) - Graphentheorie - Udemy]( https://www.udemy.com/share/102cau3@21FVJQ7_bp-OR7OE0ICW3VNT6W3M5vyPx3Bp_WKjHPaeWexxD8ivtySUg8Kon3CZaw==/)
+
 
 
 # Ideas
