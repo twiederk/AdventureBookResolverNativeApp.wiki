@@ -1,3 +1,8 @@
+# Version 4.4.0 (26.10.2021)
+* Added zooming (50%, 100%, 200%)
+* Use -ktx libs
+
+
 # Version 4.3.1 (25.10.2021)
 * Bug fix: missing update of GraphPanel by closing EntryDialog with ok
 * Bug fix: app crashes if adding an action pointing to the same id like the current entry
