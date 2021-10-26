@@ -50,6 +50,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
+* touch node on graph allows to change title of node
 * display edge.label for next actions to line in Graph
 * current entry isn’t readable, because it is overdrawn by next entry
 * bug: center() calculates with different height, because of the soft keyboard
