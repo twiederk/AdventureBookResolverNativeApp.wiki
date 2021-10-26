@@ -9,11 +9,11 @@
 
 
 # ToDos
+* calculate with of node based on number of letters
 
 
 
-
-# Kow-How
+# Know-How
 
 
 
