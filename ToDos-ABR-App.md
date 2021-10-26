@@ -1,8 +1,6 @@
 # Requirements
 ## Business
 * [DONE] add zooming (50%, 100%, 200%)
-* touch node on graph allows to change title of node
-
 
 
 
@@ -12,6 +10,8 @@
 
 
 # ToDos
+* DoD
+* Release
 
 
 
@@ -22,4 +22,5 @@
 
 
 # Ideas
+* touch node on graph allows to change title of node
 
