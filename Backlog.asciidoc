@@ -129,6 +129,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * create professional icon
 * create store entry (add images, add description)
 * create manual
+
 == MVP
 ** replace GenericCommandPanel with GUI (Create, Unvisited, Path, Run, Search, Roll die, Way points, Solve, Set way mark)
 ** display of graph (must-have)
