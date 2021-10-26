@@ -19,5 +19,4 @@
 
 
 # Ideas
-* touch node on graph allows to change title of node
 
