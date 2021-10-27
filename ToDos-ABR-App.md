@@ -9,7 +9,7 @@
 
 
 # ToDos
-* calculate with of node based on number of letters
+* draw next test on paper and calculate coordinates manually
 
 
 
