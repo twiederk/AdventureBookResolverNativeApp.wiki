@@ -24,6 +24,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 
 = Main Activity
+* add Load action in main menu
 * load and save games only to internal files
 * getExternalStoragePublicDirectory(String!): File! is deprecated
 * save game by quitting the app and load game by starting/resuming the app
