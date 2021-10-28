@@ -1,3 +1,7 @@
+# Verson 4.5.0 (28.10.2021)
+* Render complete title of book entry in graph without overlapping other book entries
+
+
 # Version 4.4.0 (26.10.2021)
 * Added zooming (50%, 100%, 200%)
 * Use -ktx libs
