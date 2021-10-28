@@ -8,8 +8,6 @@
 
 
 # ToDos
-* DoD
-* Release
 
 
 
@@ -18,4 +16,3 @@
 
 
 # Ideas
-* Add Load action in main menu
