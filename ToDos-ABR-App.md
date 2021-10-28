@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* [DONE] current entry isn’t readable, because it is overdrawn by next entry
 
 
 
