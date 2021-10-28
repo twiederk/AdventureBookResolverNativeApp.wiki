@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* current entry isn’t readable, because it is overdrawn by next entry
+* [DONE] current entry isn’t readable, because it is overdrawn by next entry
 
 
 
@@ -9,7 +9,8 @@
 
 
 # ToDos
-* fix tests
+* DoD
+* Release
 
 
 
