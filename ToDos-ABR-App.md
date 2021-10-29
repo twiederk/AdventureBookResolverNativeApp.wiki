@@ -12,9 +12,9 @@
 
 
 # ToDos
-* prepare display of edge.label on piece of paper
-** decide where to display the edge.label
-** calculate the coordinates of the GraphEntries and GraphEdges
+* fix unit tests
+  * add labelX and labelY to unit tests
+* increase padding between GraphEntries of different depth
 
 
 # Know-How
