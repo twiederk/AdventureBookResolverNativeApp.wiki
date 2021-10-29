@@ -12,9 +12,8 @@
 
 
 # ToDos
-* Calculate edge coordinates of existing graph on paper
-* Use gray for graph entries
 * Fix unit tests
+* Calculate edge coordinates of existing graph on paper
 * Scale tests should use base coordinates an multiply it with scale
 * prepare display of edge.label on piece of paper
 ** decide where to display the edge.label
