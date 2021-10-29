@@ -12,9 +12,11 @@
 
 
 # ToDos
+* increase padding between GraphEntries of different depth
+  * Try different passing sizes with app (250, 300, 350)
 * fix unit tests
   * add labelX and labelY to unit tests
-* increase padding between GraphEntries of different depth
+
 
 
 # Know-How
