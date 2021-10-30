@@ -4,9 +4,9 @@
   * Proofreading 4 typos
 * all code changes committed
 * all unit and instrumentation tests are green
-* number of tests: 24 / 140
+* number of tests: 24 / 143
 * JUnit test coverage com.d20charactersheet.adventurebookresolver.nativeapp
-  * Class: 84% | Method: 71% | Line: 64%
+  * Class: 84% | Method: 70% | Line: 64%
 * squashed to one commit
 * merged into master branch!!!
 * released version from master branch (remove -SNAPSHOT in build.gradle (app))
