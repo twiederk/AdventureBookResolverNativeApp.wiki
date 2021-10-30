@@ -1,4 +1,9 @@
-# Verson 4.5.0 (28.10.2021)
+# Version 4.6.0 (30.10.2021)
+* display edge.label for actions to line in Graph
+* display message if action isn't added, because of missing label or id
+
+
+# Version 4.5.0 (28.10.2021)
 * Render complete title of book entry in graph without overlapping other book entries
 
 
