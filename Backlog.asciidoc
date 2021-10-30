@@ -51,6 +51,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 == GraphPanel
 * touch node on graph allows to change title of node
+* bug: when the app is started the graph is not centered properly
 * bug: center() calculates with different height, because of the soft keyboard
 * click on other entry => center on entry
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
