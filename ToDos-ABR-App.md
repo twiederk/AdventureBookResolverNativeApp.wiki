@@ -24,3 +24,4 @@
 
 
 # Ideas
+* Bug: When the app is started the graph is not centered properly
