@@ -23,5 +23,6 @@
 
 
 # Ideas
+* export graph to image
 
 
