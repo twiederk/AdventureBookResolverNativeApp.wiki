@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-
+* arrange graph entries centered above their children
 
 
 ## Technical
