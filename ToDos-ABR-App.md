@@ -8,7 +8,12 @@
 
 
 # To-Dos
-* test with Universum.abr
+* fix test with Universum.abr
+  * getChildren => getDeeperChildren
+  * isLeaf => hasDeeperChildren
+  * rename Universum.abr => UniverseOfInfinity
+* test with all played books
+* test with diamond
 * implement TraversalBookRenderer
   * implement calculation of edges
   * implement center() or should it happen only in GraphCanvas?
