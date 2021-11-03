@@ -8,11 +8,6 @@
 
 
 # To-Dos
-* create test with two nodes having a circle
-* create test with three nodes having a circle
-* create test with four nodes having a circle (diamond)
-  * isLeaf => hasDeeperChildren
-* test with all played books
 * implement TraversalBookRenderer
   * implement calculation of edges
   * implement center() or should it happen only in GraphCanvas?
