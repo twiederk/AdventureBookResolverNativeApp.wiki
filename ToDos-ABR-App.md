@@ -8,6 +8,10 @@
 
 
 # To-Dos
+* analyse
+  * new book
+  * add entry throne (2)
+  * add entry king (3)
 * implement TraversalBookRenderer
   * implement calculation of edges
   * implement center() or should it happen only in GraphCanvas?
