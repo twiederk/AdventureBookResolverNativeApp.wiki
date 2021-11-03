@@ -9,7 +9,6 @@
 
 # To-Dos
 * implement TraversalBookRenderer
-  * implement calculation of edges
   * implement center() or should it happen only in GraphCanvas?
   * implement touch() or should it happen only in GraphCanvas?
 * scaling should happen only in GraphCanvas
