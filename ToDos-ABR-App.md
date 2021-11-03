@@ -11,6 +11,7 @@
 * implement TraversalBookRenderer
   * implement center() or should it happen only in GraphCanvas?
   * implement touch() or should it happen only in GraphCanvas?
+* check graph of Starship Traveller book
 * scaling should happen only in GraphCanvas
 * replace use of DepthBookRenderer class with BookRenderer interface
 * refactor TraversalBookRenderer.calculateEntry
