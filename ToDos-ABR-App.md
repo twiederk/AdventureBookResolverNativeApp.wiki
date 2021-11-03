@@ -8,12 +8,6 @@
 
 
 # To-Dos
-* add test
-  * create graph
-  * render
-  * add entry
-  * render
-  * assert that internal data of TraversalBookRenderer is cleared
 * implement TraversalBookRenderer
   * implement calculation of edges
   * implement center() or should it happen only in GraphCanvas?
