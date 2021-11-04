@@ -28,5 +28,5 @@
 
 # Ideas
 * export graph to image
-
+* bug: label of edges overlap entries in graph
 
