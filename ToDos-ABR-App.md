@@ -9,7 +9,7 @@
 
 # To-Dos
 * implement TraversalBookRenderer
-  * implement center() or should it happen only in GraphCanvas?
+  * remove BookRenderer.center()
   * implement touch() or should it happen only in GraphCanvas?
 * check graph of Starship Traveller book
 * scaling should happen only in GraphCanvas
