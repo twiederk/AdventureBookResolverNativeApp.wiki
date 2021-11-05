@@ -8,8 +8,8 @@
 
 
 # To-Dos
-* check graph of Starship Traveller book
 * implement scaling in GraphCanvas
+* check graph of Starship Traveller book
 * replace use of DepthBookRenderer class with BookRenderer interface
 * refactor TraversalBookRenderer.calculateEntry
   * does GraphEntry require property depth?
