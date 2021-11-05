@@ -8,10 +8,6 @@
 
 
 # To-Dos
-* implement TraversalBookRenderer
-  * implement touch() or should it happen only in GraphCanvas?
-    * fix tests with touch()
-    * remove BookRenderer.touch()
 * check graph of Starship Traveller book
 * implement scaling in GraphCanvas
 * replace use of DepthBookRenderer class with BookRenderer interface
