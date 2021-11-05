@@ -8,7 +8,6 @@
 
 
 # To-Dos
-* implement scaling in GraphCanvas
 * check graph of Starship Traveller book
 * replace use of DepthBookRenderer class with BookRenderer interface
 * refactor TraversalBookRenderer.calculateEntry
