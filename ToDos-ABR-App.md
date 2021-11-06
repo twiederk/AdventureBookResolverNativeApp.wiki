@@ -10,6 +10,7 @@
 # To-Dos
 * refactor TraversalBookRenderer.calculateEntry
   * does GraphEntry require property depth?
+  * try to return mocked scaled color from GraphPaint to avoid Hamcrest matcher in verify statements
 * What is the condition to use the width of current entry and not the width of its children?
   * only entry on this depth level
   * last entry on this depth level
@@ -23,6 +24,7 @@
 
 
 # Ideas
+* use with to edge label to center label on x coordinates from label
 * export graph to image
 ```
 public static Bitmap loadBitmapFromView(View v) {
