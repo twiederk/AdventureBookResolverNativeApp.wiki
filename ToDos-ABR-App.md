@@ -8,7 +8,6 @@
 
 
 # To-Dos
-* check graph of Starship Traveller book
 * refactor TraversalBookRenderer.calculateEntry
   * does GraphEntry require property depth?
 * What is the condition to use the width of current entry and not the width of its children?
@@ -44,4 +43,6 @@ try (FileOutputStream out = new FileOutputStream(filename)) {
 ```
 * bug: label of edges overlap entries in graph
 * replace use of DepthBookRenderer class with BookRenderer interface in KoinConfiguration
+* create test for TraveralBookRenderer with two smaller children above larger parent
+* create test for TraveralBookRenderer with smaller children of another smaller child above larger parent
 
