@@ -1,3 +1,7 @@
+# Version 4.7.0 (08.11.2021)
+* arrange graph entries centered above their children (TraversalBookRenderer)
+
+
 # Version 4.6.0 (30.10.2021)
 * display edge.label for actions to line in Graph
 * display message if action isn't added, because of missing label or id
