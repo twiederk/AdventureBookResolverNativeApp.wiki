@@ -3,6 +3,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc:
 
 = Architecture
+* bug: open failed: EACCES (Permission denied) when loading a book from file on other device (tablet)
 * use ArchUnit to check package dependencies (framework)
 * use tabs as headings for fragments (tabbed activity)
 * update html layout of graph fragment
