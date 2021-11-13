@@ -45,6 +45,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 = GraphFragment
 
 == AddActionDialog
+* IMEAction: use tab to enter id of entry
 
 == EntryDialog
 * display icon when swiping to delete an action
