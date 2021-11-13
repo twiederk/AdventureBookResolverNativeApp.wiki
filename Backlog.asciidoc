@@ -56,6 +56,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * display entries with combat differently (color or icon)
   * requires ABR framework change
 * center label on x coordinates from label
+* y coordinate of label can vary between of and even children to avoid overdrawing
 * touch node on graph allows to change title of node
 * bug: when the app is started the graph is not centered properly
 * bug: center() calculates with different height, because of the soft keyboard
