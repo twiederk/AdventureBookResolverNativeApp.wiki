@@ -52,6 +52,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
+* display entry title in two lines to require less space for each GraphEntry
 * inline TraversalBookRenderer.log()
 * display entries with combat differently (color or icon)
   * requires ABR framework change
