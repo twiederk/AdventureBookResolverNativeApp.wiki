@@ -6,7 +6,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * bug: open failed: EACCES (Permission denied) when loading a book from file on other device (tablet)
 * use ArchUnit to check package dependencies (framework)
 * use tabs as headings for fragments (tabbed activity)
-* update html layout of graph fragment
 * The 'kotlin-android-extensions' Gradle plugin is deprecated. Please use this migration guide (https://goo.gle/kotlin-android-extensions-deprecation) to start working with View Binding (https://developer.android.com/topic/libraries/view-binding) and the 'kotlin-parcelize' plugin.
 * use Firebase Test Lab to test with "monkeys"
 * replace Action with LabeledEdge (access protected source and dest)
@@ -14,6 +13,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * update html layouts
 ** PlayerPanel: add content of InventoryFragment, remove BookPanel
 ** SolutionPanel: add BookPanel
+** GraphFragment
 * use same naming convention for all tests
 * improve test coverage of Logger, LogFragment, LogActivity
 * check layout of Titan Companion app
@@ -52,22 +52,18 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
-* GraphView and GraphCanvas doesn't survirve configuration change. Data stored in this components is lost on a configuration change (scale, viewportX and viewportY)
-* bug: view is not centered, when moving to another entry
-* display entry title in two lines to require less space for each GraphEntry
-* inline TraversalBookRenderer.log()
-* display entries with combat differently (color or icon)
-  * requires ABR framework change
-* center label on x coordinates from label
-* y coordinate of label can vary between of and even children to avoid overdrawing
-* touch node on graph allows to change title of node
 * bug: when the app is started the graph is not centered properly
 * bug: center() calculates with different height, because of the soft keyboard
+* bug: label of edges overlap entries in graph
+* GraphView and GraphCanvas doesn't survirve configuration change. Data stored in this components is lost on a configuration change (scale, viewportX and viewportY)
+* display entry title in two lines to require less space for each GraphEntry
+* display entries with combat differently (color or icon)
+  * requires ABR framework change
+* touch node on graph allows to change title of node
 * click on other entry => center on entry
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
 * move to new entry can open entry panel immediately => title of action could be title of new entry
 * display title and label only for current entry and next entries
-* sort entries with same depth by being part of path and then by visited/unvisited
 * frustum culling
 * reduce number of arguments of GraphEntry and GraphEdge constructor
 * drag'n'drop entries on image, in including edges
@@ -80,12 +76,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
         // Draw the shadow
         drawOval(shadowBounds, shadowPaint)
 ....
-* center entries of each depth level
-....
-      maxWidth: max number of entries * (WIDTH + PADDING)
-      position = maxWidth / (number of entries + 1)
-      left = (position * index) - (WIDTH / 2)
-....
+
 * export graph to image
 ```
 public static Bitmap loadBitmapFromView(View v) {
@@ -104,14 +95,23 @@ try (FileOutputStream out = new FileOutputStream(filename)) {
 }
 
 ```
-* bug: label of edges overlap entries in graph
 * replace use of DepthBookRenderer class with BookRenderer interface in KoinConfiguration
 * create test for TraveralBookRenderer with two smaller children above larger parent
 * create test for TraveralBookRenderer with smaller children of another smaller child above larger parent
 
+=== DepthBookRenderer
+* sort entries with same depth by being part of path and then by visited/unvisited
+* center entries of each depth level
+....
+      maxWidth: max number of entries * (WIDTH + PADDING)
+      position = maxWidth / (number of entries + 1)
+      left = (position * index) - (WIDTH / 2)
+....
+
 = PlayerFragment
 
 == AttributesPanel
+* bug: text provision is broken in two lines
 
 == GoldPanel
 
@@ -147,12 +147,6 @@ try (FileOutputStream out = new FileOutputStream(filename)) {
 ** Run
 ** Search
 ** RollDie: may be same way like Titan Companion (sandwich menu) and dialog to display result
-
-
-== Tables
-* bug: AttributesPanel: text provision is broken in two lines
-* GraphPanel: is rendering of graph to large?
-* display EntryDialog as fragment left to graph
 
 
 = Sales
