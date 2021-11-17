@@ -52,6 +52,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
+* GraphView and GraphCanvas doesn't survirve configuration change. Data stored in this components is lost on a configuration change (scale, viewportX and viewportY)
 * bug: view is not centered, when moving to another entry
 * display entry title in two lines to require less space for each GraphEntry
 * inline TraversalBookRenderer.log()
