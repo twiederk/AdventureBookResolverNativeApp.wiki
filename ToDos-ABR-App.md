@@ -11,7 +11,8 @@
 
 
 # To-Dos
-* DoR
+* bug: view is not centered, when moving to another entry
+  * moving to other entry updates the current entry (ABR-Framework moveToNextEntry), but the GraphView hasn't called BookRenderer.render() sofar, so the center is calculated on the "old" current entry stored in GraphCanvas.graphEntries
 
 
 # Know-How
