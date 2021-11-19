@@ -3,7 +3,7 @@
 * [DONE] bug: view is not centered, when moving to another entry
 * [DONE] center label on x coordinates from label
 * y coordinate of label can vary between odd and even children to avoid overdrawing
-* add zoom of 10% and 25%
+* [DONE] add zoom of 10% and 25%
 
 
 ## Technical
