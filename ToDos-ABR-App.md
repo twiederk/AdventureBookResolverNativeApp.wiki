@@ -10,7 +10,8 @@
 
 
 # To-Dos
-* pan of graph doesn't work any more
+* bug: pan of graph doesn't work any more
+  * GraphView.onDraw always calls guardedCenterOnCurrentBookEntry()
 * calls of `GraphPanel.update() { guardedCenterOnCurrentEntry() }`
   * startup of app: `GraphFragment.onResume() { width = 0; height = 0 }`
   * swipe between fragments: `GraphFragment.onResume() { width = 1080; height = 1984 }`
