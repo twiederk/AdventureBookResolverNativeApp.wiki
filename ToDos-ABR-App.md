@@ -10,8 +10,9 @@
 
 
 # To-Dos
-* pan of graph doesn't work any more
 * graph disappears after changing zoom
+  * center is calculated on unzoomed data
+* pan of graph doesn't work any more
 * calls of `GraphPanel.update() { guardedCenterOnCurrentEntry() }`
   * startup of app: `GraphFragment.onResume() { width = 0; height = 0 }`
   * swipe between fragments: `GraphFragment.onResume() { width = 1080; height = 1984 }`
