@@ -55,6 +55,8 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * bug: when the app is started the graph is not centered properly
 * bug: center() calculates with different height, because of the soft keyboard
 * bug: label of edges overlap entries in graph
+* animate move to graph entry (animate x and y coordinate, if also scale is animated the move would look like a jump)
+* y coordinate of label can vary between odd and even children to avoid overdrawing
 * GraphView and GraphCanvas doesn't survirve configuration change. Data stored in this components is lost on a configuration change (scale, viewportX and viewportY)
 * display entry title in two lines to require less space for each GraphEntry
 * display entries with combat differently (color or icon)
