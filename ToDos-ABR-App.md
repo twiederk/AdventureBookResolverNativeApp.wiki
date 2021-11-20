@@ -1,8 +1,6 @@
 # Requirements
 ## Business
-* [DONE] bug: view is not centered, when moving to another entry
-* [DONE] center label on x coordinates from label
-* [DONE] add zoom of 10% and 25%
+
 
 
 ## Technical
