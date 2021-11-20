@@ -1,3 +1,9 @@
+# Version 4.8.0 (20.11.2021)
+* bug: view is not centered, when moving to another entry
+* center label on x coordinates from label
+* add zoom of 10% and 25%
+
+
 # Version 4.7.0 (08.11.2021)
 * arrange graph entries centered above their children (TraversalBookRenderer)
 
