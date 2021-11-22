@@ -3,8 +3,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc:
 
 = Architecture
-* bug: open failed: EACCES (Permission denied) when loading a book from file on other device (tablet)
-* use ArchUnit to check package dependencies (framework)
 * use tabs as headings for fragments (tabbed activity)
 * The 'kotlin-android-extensions' Gradle plugin is deprecated. Please use this migration guide (https://goo.gle/kotlin-android-extensions-deprecation) to start working with View Binding (https://developer.android.com/topic/libraries/view-binding) and the 'kotlin-parcelize' plugin.
 * use Firebase Test Lab to test with "monkeys"
@@ -45,18 +43,15 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 = GraphFragment
 
 == AddActionDialog
-* IMEAction: use tab to enter id of entry
 
 == EntryDialog
 * display icon when swiping to delete an action
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
-* bug: when zoom is changed the view centers on the wrong position
 * bug: center() calculates with different height, because of the soft keyboard
 * bug: label of edges overlap entries in graph
 * animate move to graph entry (animate x and y coordinate, if also scale is animated the move would look like a jump)
-* y coordinate of label can vary between odd and even children to avoid overdrawing
 * GraphView and GraphCanvas doesn't survirve configuration change. Data stored in this components is lost on a configuration change (scale, viewportX and viewportY)
 * display entry title in two lines to require less space for each GraphEntry
 * display entries with combat differently (color or icon)
