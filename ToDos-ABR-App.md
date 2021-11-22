@@ -14,7 +14,8 @@
 
 
 # To-Dos
-
+* DoR
+* AddActionDialog: IMEAction: use tab to enter id of entry
 
 
 # Know-How
