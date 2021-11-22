@@ -1,6 +1,7 @@
 # Requirements
 ## Business
 * [DONE] AddActionDialog: IMEAction: use tab to enter id of entry
+* [DONE] AddActionDialog: IMEAction: use actionDone to create action and close dialog
 * [DONE] y coordinate of label can vary between odd and even children to avoid overdrawing
 * GraphPanel:
   * save Button in lower left corner
@@ -21,6 +22,5 @@
 
 
 # Ideas
-AddActionDialog: IMEAction: use actionDone to create action and close dialog
-
+* AddActionDialog: label text edit field recieves focus and keyboard is shown
 
