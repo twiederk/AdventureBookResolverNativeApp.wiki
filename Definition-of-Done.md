@@ -1,12 +1,11 @@
 ## Definition of Done (Scope: Ignore abr files)
 * code analyze 
-  * Android 3 warnings
+  * Android 5 warnings
   * Kotlin 1 warning
   * Proofreading 4 typos
 * all code changes committed
 * all unit and instrumentation tests are green
-* all unit and instrumentation tests are green
-  * unit tests: 163 / 163
+  * unit tests: 164 / 164
   * coverage: Class: 85% | Method: 73% | Line: 69% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
   * instrumented tests: 27 / 27
 * squashed to one commit
