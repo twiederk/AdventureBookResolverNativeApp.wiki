@@ -13,8 +13,6 @@
 
 
 # To-Dos
-* check unit tests
-* check instrumented tests
 * add test for save-fab button (see add-action-fab)
 * DoD
 * Release
