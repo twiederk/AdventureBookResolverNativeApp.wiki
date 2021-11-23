@@ -1,3 +1,9 @@
+# Version 4.9.0 (23.11.2021)
+* Added IMEActions to AddActionDialog
+* Added save fab
+* Display labels in alternating Y-position
+
+
 # Version 4.8.0 (20.11.2021)
 * bug: view is not centered, when moving to another entry
 * center label on x coordinates from label
