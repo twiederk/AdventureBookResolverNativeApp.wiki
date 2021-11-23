@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* add test for save-fab button (see add-action-fab)
 * DoD
 * Release
 
