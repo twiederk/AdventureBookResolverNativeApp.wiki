@@ -24,6 +24,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 
 = Main Activity
+* display message after save fab is touched and game is saved
 * add Load action in main menu
 * load and save games only to internal files
 * getExternalStoragePublicDirectory(String!): File! is deprecated
@@ -48,6 +49,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 == EntryDialog
 * display icon when swiping to delete an action
 * add button or checkbox to mark entry as way point to EntryPanel
+* add IME Action done when editing the title of the entry
 
 == GraphPanel
 * bug: when zoom is changed the view centers on the wrong position
