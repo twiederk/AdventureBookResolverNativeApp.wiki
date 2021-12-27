@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* display message after save fab is touched and game is saved
+* [DONE] display message after save fab is touched and game is saved
 * [DONE] bug: open failed: EACCES (Permission denied) when loading a book from file on other device (tablet)
 
 
@@ -12,7 +12,9 @@
 
 # To-Dos
 * use app on tablet
-* display message after save fab is touched and game is saved
+* DoD
+* release
+
 
 
 # Know-How
