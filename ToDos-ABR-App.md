@@ -12,7 +12,6 @@
 
 # To-Dos
 * use app on tablet
-* update dependencies
 * display message after save fab is touched and game is saved
 
 
