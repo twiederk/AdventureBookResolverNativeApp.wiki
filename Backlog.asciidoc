@@ -47,7 +47,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * bug: when zoom is changed the view centers on the wrong position
 * bug: center() calculates with different height, because of the soft keyboard
 * bug: label of edges overlap entries in graph
-* render current path in TraversalBookRenderer
 * Implement BookRenderer which puts current path in direct line
 * animate move to graph entry (animate x and y coordinate, if also scale is animated the move would look like a jump)
 * GraphView and GraphCanvas doesn't survirve configuration change. Data stored in this components is lost on a configuration change (scale, viewportX and viewportY)
@@ -90,9 +89,11 @@ try (FileOutputStream out = new FileOutputStream(filename)) {
 }
 
 ```
+
 === TraversalBookRenderer
 * create test for TraveralBookRenderer with two smaller children above larger parent
 * create test for TraveralBookRenderer with smaller children of another smaller child above larger parent
+* render current path in TraversalBookRenderer
 
 === DepthBookRenderer
 * sort entries with same depth by being part of path and then by visited/unvisited
