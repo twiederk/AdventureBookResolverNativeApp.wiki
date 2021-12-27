@@ -11,8 +11,6 @@
 
 # To-Dos
 * use app on tablet
-* add load to Main Menu
-* remove manage external permission
 * remove load from generic command
 * remove save from Main Menu
 
