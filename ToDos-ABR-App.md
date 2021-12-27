@@ -9,10 +9,11 @@
 
 
 
+
 # To-Dos
 * use app on tablet
-* remove load from generic command
-
+* update dependencies
+* display message after save fab is touched and game is saved
 
 
 # Know-How
