@@ -47,6 +47,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * bug: when zoom is changed the view centers on the wrong position
 * bug: Zoom Level is lost, after visiting another Fragment
 * bug: center() calculates with different height, because of the soft keyboard
+* bug: touch entry which is not the current entry, then the graph centers in current entry this should not happen. Instead the touched entry should be displayed for edit or nothing should happen.
 * bug: label of edges overlap entries in graph
 * current selected Zoom Level should be Highlighter in some was,
 * Implement BookRenderer which puts current path in direct line
