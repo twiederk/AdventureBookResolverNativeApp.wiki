@@ -1,8 +1,5 @@
 ## Definition of Done (Scope: Ignore abr files)
 * code analyze 
-  * Android 5 warnings
-  * Kotlin 1 warning
-  * Proofreading 4 typos
 * all code changes committed
 * all unit and instrumentation tests are green
   * unit tests: 164 / 164
