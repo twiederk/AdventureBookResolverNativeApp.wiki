@@ -18,14 +18,11 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 
 = Main Activity
-* add Load action in main menu
 * load and save games only to internal files
-* getExternalStoragePublicDirectory(String!): File! is deprecated
 * save game by quitting the app and load game by starting/resuming the app
 ** check rights to access filesystem only by loading or saving a file
 * add export and import functionality
 ** request permissions only where it is needed
-** move load to option menu and open LoadDialog which displays list of games to load in RecyclerView
 ** rename load/save to export/import and keep them in Generic command panel
 * remove clear history from main menu
 * create instrumented test for restart from option menu
@@ -45,20 +42,15 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 == GraphPanel
 * bug: when zoom is changed the view centers on the wrong position
-* bug: Zoom Level is lost, after visiting another Fragment
 * bug: center() calculates with different height, because of the soft keyboard
-* bug: touch entry which is not the current entry, then the graph centers in current entry this should not happen. Instead the touched entry should be displayed for edit or nothing should happen.
 * bug: label of edges overlap entries in graph
-* lines of actions must be scaled according to Zoom level
-* current selected Zoom Level should be Highlighter in some was,
+* current selected zoom level should be high lighted in some way
 * Implement BookRenderer which puts current path in direct line
 * animate move to graph entry (animate x and y coordinate, if also scale is animated the move would look like a jump)
 * GraphView and GraphCanvas doesn't survirve configuration change. Data stored in this components is lost on a configuration change (scale, viewportX and viewportY)
 * display entry title in two lines to require less space for each GraphEntry
 * display entries with combat differently (color or icon)
   * requires ABR framework change
-* touch on graph entry => change title of entry
-* touch on other entry => center on entry
 * display title and label only for current entry and next entries
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
 * move to new entry can open entry panel immediately => title of action could be title of new entry
@@ -75,29 +67,9 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
         drawOval(shadowBounds, shadowPaint)
 ....
 
-* export graph to image
-```
-public static Bitmap loadBitmapFromView(View v) {
-    Bitmap b = Bitmap.createBitmap( v.getLayoutParams().width, v.getLayoutParams().height, Bitmap.Config.ARGB_8888);                
-    Canvas c = new Canvas(b);
-    v.layout(v.getLeft(), v.getTop(), v.getRight(), v.getBottom());
-    v.draw(c);
-    return b;
-}
-
-try (FileOutputStream out = new FileOutputStream(filename)) {
-    bmp.compress(Bitmap.CompressFormat.PNG, 100, out); // bmp is your Bitmap instance
-    // PNG is a lossless format, the compression factor (100) is ignored
-} catch (IOException e) {
-    e.printStackTrace();
-}
-
-```
-
 === TraversalBookRenderer
 * create test for TraveralBookRenderer with two smaller children above larger parent
 * create test for TraveralBookRenderer with smaller children of another smaller child above larger parent
-* render current path in TraversalBookRenderer
 
 === DepthBookRenderer
 * sort entries with same depth by being part of path and then by visited/unvisited
