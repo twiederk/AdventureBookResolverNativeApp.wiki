@@ -291,7 +291,7 @@
 
 
 
-# Version 0.1.0
+# Version 0.1.0 (30.09.2019)
 * compress and decompress scripts
 * display book title
 * create layout for main, inventory and generic command tab
