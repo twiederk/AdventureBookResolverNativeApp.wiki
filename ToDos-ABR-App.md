@@ -15,10 +15,10 @@
 
 # To-Dos
 * export graph to image
-```
-val width = graphView.graphCanvas.getMaxRight
-val height = graphView.graphCanvas.getMaxButtom
-```
+  * replace spike with real implementation
+    * DoR
+    * extract to separate class
+    * implement tests
 
 
 
