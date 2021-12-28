@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* remove requestLegacyExternalStorage=true
 * use app on tablet
 * DoD
 * release
