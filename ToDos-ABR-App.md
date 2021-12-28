@@ -9,8 +9,6 @@
 
 
 # To-Dos
-* use app on tablet
-* release
 
 
 
