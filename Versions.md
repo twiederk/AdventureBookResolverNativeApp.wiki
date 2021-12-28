@@ -1,3 +1,8 @@
+# Version 4.10.0 (28.12.2021)
+* Bug fix: open failed: EACCES (Permission denied) when loading a book from file on Android 11 (Scoped Storage)
+* Added display of message when game is saved.
+
+
 # Version 4.9.0 (23.11.2021)
 * Added IMEActions to AddActionDialog
 * Added save fab
