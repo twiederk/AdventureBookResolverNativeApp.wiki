@@ -14,10 +14,7 @@
 
 # To-Dos
 * export graph to image
-  * replace spike with real implementation
-    * DoR
-    * extract to separate class
-    * implement tests
+  * implement tests
 
 
 
