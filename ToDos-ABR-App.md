@@ -25,5 +25,6 @@
 * move ABR ToDo.txt containing ToDos, backlog and version to Wiki
 * select title of book entry in EntryDialog, if title is "untitled"
 * add IME Action to close and save to Entry Dialog TextViews
+* bug: notes always disappear
 
 
