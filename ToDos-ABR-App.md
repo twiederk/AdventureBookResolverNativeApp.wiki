@@ -1,9 +1,5 @@
 # Requirements
 ## Business
-* [DONE] export graph to image
-* [DONE] bug: lines of actions must be scaled according to zoom level
-* [DONE] bug: touch entry which is not the current entry, then the graph centers in current entry this should not happen.
-* [DONE] bug: zoom Level is lost, after visiting another fragment
 
 
 
