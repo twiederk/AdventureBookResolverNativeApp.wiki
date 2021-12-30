@@ -27,5 +27,6 @@
 * add IME Action to close and save to Entry Dialog TextViews
 * bug: notes always disappear
 * bug: search for "Spiegel" doesn't find any result
+* bug: export to PNG crashes if image is to large. Workaround: scale to smaller image size
 
 
