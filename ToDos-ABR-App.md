@@ -16,7 +16,6 @@
 
 
 # Ideas
-* move ABR ToDo.txt containing ToDos, backlog and version to Wiki
 
 
 
