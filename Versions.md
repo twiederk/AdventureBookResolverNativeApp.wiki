@@ -1,3 +1,10 @@
+# Version 4.11.0 (30.12.2021)
+* export graph to image
+* bug: lines of actions must be scaled according to zoom level
+* bug: touch entry which is not the current entry, then the graph centers in current entry this should not happen.
+* bug: zoom Level is lost, after visiting another fragment
+
+
 # Version 4.10.0 (28.12.2021)
 * Bug fix: open failed: EACCES (Permission denied) when loading a book from file on Android 11 (Scoped Storage)
 * Added display of message when game is saved.
