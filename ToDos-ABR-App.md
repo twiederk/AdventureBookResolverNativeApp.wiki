@@ -28,6 +28,7 @@
 * bug: notes always disappear
 * bug: search for "Spiegel" doesn't find any result
 * bug: export to PNG crashes if image is to large. Workaround: scale to smaller image size
+* entries of search result should be touchable to edit them
 
 
 
