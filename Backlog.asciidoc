@@ -14,10 +14,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * allow roll die everywhere in the app
 * use same naming convention for all tests
 * check layout of Titan Companion app
-* ResetCommand: resets to specific entry. Like "go back to chapter start" in Minecraft book
-** increase number of tries
-** resets current entry to specific entry
-** deletes all actions until specific entry (like an undo)
 
 
 = Main Activity
