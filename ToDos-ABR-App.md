@@ -26,5 +26,6 @@
 * select title of book entry in EntryDialog, if title is "untitled"
 * add IME Action to close and save to Entry Dialog TextViews
 * bug: notes always disappear
+* bug: search for "Spiegel" doesn't find any result
 
 
