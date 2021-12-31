@@ -25,6 +25,9 @@
 * select title of book entry when title is "untitled" (EntryDialog)
 * render shadow behind edges
 * replace fragments with composables (screens)
+  * use compose-navigation
 * replace panels with composable
 * replace panel.update with observation of viewModel (LiveData or State)
 * TraversalBookRenderer should draw below entries without children
+* publish abr-shell-ui
+  * document release process
