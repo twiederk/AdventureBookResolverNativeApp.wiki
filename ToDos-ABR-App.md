@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* bug: notes always disappear (BookPanel)
+* [DONE] bug: notes always disappear (BookPanel)
 * add IME Action done when editing the title of the entry (EntryDialog)
 * select title of book entry when title is "untitled" (EntryDialog)
 * render shadow behind entries
