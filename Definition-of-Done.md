@@ -1,5 +1,4 @@
-## Definition of Done (Scope: Ignore abr files)
-* code analyze 
+* code analyze (scope: Ignore abr files)
 * all code changes committed
 * all unit and instrumentation tests are green
   * unit tests: 163 / 163
