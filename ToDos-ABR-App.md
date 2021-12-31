@@ -12,6 +12,7 @@
 
 
 # To-Dos
+* bug: notes always disappear (BookPanel)
 * render shadow behind entries
 ```
         private val shadowPaint = Paint(0).apply {
