@@ -23,3 +23,4 @@
 
 # Ideas
 * select title of book entry when title is "untitled" (EntryDialog)
+* render shadow behind edges
