@@ -27,3 +27,4 @@
 * replace fragments with composables (screens)
 * replace panels with composable
 * replace panel.update with observation of viewModel (LiveData or State)
+* TraversalBookRenderer should draw below entries without children
