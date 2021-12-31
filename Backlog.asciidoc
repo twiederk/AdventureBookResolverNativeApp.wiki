@@ -1,7 +1,3 @@
-= Backlog
-Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
-:toc:
-
 = Architecture
 * entries of search result should be touchable to edit them
 * bug: export to PNG crashes if image is to large. Workaround: scale to smaller image size
