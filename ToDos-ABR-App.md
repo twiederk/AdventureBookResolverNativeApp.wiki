@@ -31,3 +31,4 @@
 * TraversalBookRenderer should draw below entries without children
 * publish abr-shell-ui
   * document release process
+* Bug: App crashes when save of game fails, because of missing access rights
