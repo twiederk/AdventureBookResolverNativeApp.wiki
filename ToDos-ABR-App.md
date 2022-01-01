@@ -2,7 +2,7 @@
 ## Business
 * [DONE] bug: notes always disappear (BookPanel)
 * [DONE] add IME Action done when editing the title of the entry (EntryDialog)
-* render shadow behind entries
+* [DONE] render shadow behind entries
 
 
 
@@ -11,9 +11,8 @@
 
 
 # To-Dos
-* render shadow behind entries
-  * fix unit tests
-  * fix instrumented tests
+* DoD
+* Release
 
 
 
@@ -32,3 +31,4 @@
 * publish abr-shell-ui
   * document release process
 * Bug: App crashes when save of game fails, because of missing access rights
+* refactor GraphCanvas. Break loop to render shadow of entries and edge.
