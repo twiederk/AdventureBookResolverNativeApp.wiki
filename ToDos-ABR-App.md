@@ -11,7 +11,12 @@
 
 
 # To-Dos
-
+* decide how add setting of way mark to EntryDialog
+  * use view stack
+    * implement a recycler view?
+    * implement checkboxes?
+  * use compose
+    * replace whole EntryDialog with composable
 
 
 
