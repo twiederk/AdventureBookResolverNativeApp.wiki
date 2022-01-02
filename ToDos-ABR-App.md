@@ -1,7 +1,8 @@
 # Requirements
 ## Business
-* add button or checkbox to mark entry as way point to EntryPanel
-* entries of search result should be touchable to edit them
+* use case
+  * search for entries
+  * set way mark (normal, way point, dead end) in entries of the search result
 
 
 
@@ -11,12 +12,12 @@
 
 
 # To-Dos
-* decide how add setting of way mark to EntryDialog
-  * use view stack
-    * implement a recycler view?
-    * implement checkboxes?
-  * use compose
-    * replace whole EntryDialog with composable
+* add ComposeView to check inoperability
+* add search result using compose
+* use view model to store search query and result
+* use view model to handle change of query and result
+* add way mark to search result to allow setting the values (normal, way point, dead end)
+* allow to expand search result to display note of entry
 
 
 
