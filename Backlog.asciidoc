@@ -5,12 +5,10 @@
   * use compose-navigation
 * replace panels with composable
 * replace panel.update with observation of viewModel (LiveData or State)
-* entries of search result should be touchable to edit them
 * getExternalStoragePublicDirectory(String!): File! is deprecated
 * save book to cloud instead of download directory
 * allow to select different BookRenderer implementations
 * use tabs as headings for fragments (tabbed activity)
-* The 'kotlin-android-extensions' Gradle plugin is deprecated. Please use this migration guide (https://goo.gle/kotlin-android-extensions-deprecation) to start working with View Binding (https://developer.android.com/topic/libraries/view-binding) and the 'kotlin-parcelize' plugin.
 * replace Action with LabeledEdge (access protected source and dest)
 * allow roll die everywhere in the app
 * use same naming convention for all tests
@@ -37,7 +35,6 @@
 
 == EntryDialog
 * display icon when swiping to delete an action
-* add button or checkbox to mark entry as way point to EntryPanel
 * select title of book entry when title is "untitled"
 
 == GraphPanel
@@ -46,7 +43,7 @@
 * bug: when zoom is changed the view centers on the wrong position
 * bug: label of edges overlap entries in graph
 * current selected zoom level should be high lighted in some way
-* display Slider to select zoom level
+* display slider to select zoom level
 * Implement BookRenderer which puts current path in direct line
 * animate move to graph entry (animate x and y coordinate, if also scale is animated the move would look like a jump)
 * display entry title in two lines to require less space for each GraphEntry
