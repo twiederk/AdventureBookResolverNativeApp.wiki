@@ -1,8 +1,14 @@
+# Version 4.12.0 (02.01.2022)
+* Bug fix: notes always disappear (BookPanel)
+* Added IME Action done when editing the title of the entry (EntryDialog)
+* Added rendering of shadow behind entries
+
+
 # Version 4.11.0 (30.12.2021)
 * export graph to image
-* bug: lines of actions must be scaled according to zoom level
-* bug: touch entry which is not the current entry, then the graph centers in current entry this should not happen.
-* bug: zoom Level is lost, after visiting another fragment
+* Bug fix: lines of actions must be scaled according to zoom level
+* Bug fix: touch entry which is not the current entry, then the graph centers in current entry this should not happen.
+* Bug fix: zoom Level is lost, after visiting another fragment
 
 
 # Version 4.10.0 (28.12.2021)
