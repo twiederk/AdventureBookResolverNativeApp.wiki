@@ -1,8 +1,5 @@
 # Requirements
 ## Business
-* [DONE] bug: notes always disappear (BookPanel)
-* [DONE] add IME Action done when editing the title of the entry (EntryDialog)
-* [DONE] render shadow behind entries
 
 
 
@@ -11,8 +8,7 @@
 
 
 # To-Dos
-* DoD
-* Release
+
 
 
 
