@@ -31,4 +31,4 @@
 * publish abr-shell-ui
   * document release process
 * Bug: App crashes when save of game fails, because of missing access rights
-* refactor GraphCanvas. Break loop to render shadow of entries and edge.
+* refactor GraphCanvas. Break loop to render shadow of entries and edges first.
