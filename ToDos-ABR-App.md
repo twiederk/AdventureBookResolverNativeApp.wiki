@@ -13,8 +13,8 @@
 
 # To-Dos
 * add search result using compose
-  * use view model to store search result
-  * use view model to handle change of query and result
+  * fix unit tests about search
+  * display id, entry and note of entry
 * add way mark to search result to allow setting the values (normal, way point, dead end)
 * allow to expand search result to display note of entry
 * remove way mark command from Generic Command Panel
