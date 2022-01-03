@@ -18,7 +18,6 @@
 * add way mark to search result to allow setting the values (normal, way point, dead end)
 * allow to expand search result to display note of entry
 * remove way mark command from Generic Command Panel
-* fix bug: TextView output_text_view is not visible
 
 
 
@@ -27,6 +26,7 @@
 
 
 # Ideas
+* bug: if you create a new book the book.note of the old book is still visible in bookNoteEditText. Solution update according view model.
 
 
 
