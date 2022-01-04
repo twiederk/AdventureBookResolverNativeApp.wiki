@@ -12,6 +12,7 @@
 
 
 # To-Dos
+* fix layout of BookEntryCard, WayMarkDropDown is to large
 * add way mark to search result to allow setting the values (normal, way point, dead end)
   * Implement custom composable (see task type in to-do-compose udemy course)
 * replace WayMarkColor by extension function/property
