@@ -14,7 +14,6 @@
 # To-Dos
 * add way mark to search result to allow setting the values (normal, way point, dead end)
   * Implement custom composable (see task type in to-do-compose udemy course)
-* allow to expand search result to display note of entry
 * remove way mark command from Generic Command Panel
 * SearchCommand should return empty string to clear outputTextView
 
