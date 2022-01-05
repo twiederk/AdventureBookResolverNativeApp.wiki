@@ -1,3 +1,9 @@
+# Version 4.13.0 (05.01.2022)
+* Added search for book entries
+* Display search result with compose
+* Allow to set way mark of book entry in search result
+
+
 # Version 4.12.0 (02.01.2022)
 * Bug fix: notes always disappear (BookPanel)
 * Added IME Action done when editing the title of the entry (EntryDialog)
