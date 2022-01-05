@@ -14,7 +14,6 @@
 # To-Dos
 * replace WayMarkColor by extension function/property
 * add tests for WayMarkItem, WayMarkDrowDown, WayMarkColor
-* remove way mark command from Generic Command Panel
 
 
 
