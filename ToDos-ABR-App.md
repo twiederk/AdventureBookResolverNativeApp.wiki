@@ -12,9 +12,6 @@
 
 
 # To-Dos
-* fix layout of BookEntryCard, WayMarkDropDown is to large
-  * put WayMarkDropDown in separate line/row
-* Use Surface with rounded corners for each BookEntryCard, instead of Divider
 * add way mark to search result to allow setting the values (normal, way point, dead end)
   * Implement custom composable (see task type in to-do-compose udemy course)
 * replace WayMarkColor by extension function/property
@@ -24,7 +21,7 @@
 
 
 # Know-How
-
+* [https://stackoverflow.com/questions/65918835/when-should-i-use-android-jetpack-compose-surface-composable](When should I use Android Jetpack Compose Surface composable?)
 
 
 # Ideas
