@@ -25,6 +25,7 @@
 * clear view models after create or load book
 * GenericCommandFragment: SearchResult should display BookEntry in proper color of way mark
 * WayMark command should display book entries with list of BookEntryCards
+* Remove Command.Search to remove @file:Suppress("unused")
 
 
 
