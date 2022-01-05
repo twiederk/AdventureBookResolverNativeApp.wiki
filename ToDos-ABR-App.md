@@ -24,6 +24,7 @@
 * bug: if you create a new book the book.note of the old book is still visible in bookNoteEditText. Solution update according view model.
 * clear view models after create or load book
 * GenericCommandFragment: SearchResult should display BookEntry in proper color of way mark
+* WayMark command should display book entries with list of BookEntryCards
 
 
 
