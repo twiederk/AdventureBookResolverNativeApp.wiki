@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* add tests for WayMarkItem, WayMarkDrowDown
 
 
 
