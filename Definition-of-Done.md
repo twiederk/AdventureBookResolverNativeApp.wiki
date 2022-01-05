@@ -1,4 +1,5 @@
 * code analyze (scope: Ignore abr files)
+* number of @SuppressWarnings: 1
 * all code changes committed
 * all unit and instrumentation tests are green
   * unit tests: 165 / 165
