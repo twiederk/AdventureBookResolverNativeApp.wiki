@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* add way mark to search result to allow setting the values (normal, way point, dead end)
-  * searchResult = List< BookEntryViewModel >
 * replace WayMarkColor by extension function/property
 * add tests for WayMarkItem, WayMarkDrowDown, WayMarkColor
 * remove way mark command from Generic Command Panel
