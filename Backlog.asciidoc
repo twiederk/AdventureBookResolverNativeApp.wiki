@@ -1,4 +1,5 @@
 = Architecture
+* clear view models after create or load book
 * Bug: export to PNG crashes if image is to large. Workaround: scale to smaller image size
 * Bug: App crashes when save of game fails, because of missing access rights
 * replace fragments with composables (screens)
@@ -98,6 +99,9 @@
 * render an image of the calculated solution and display it
 
 = GenericCommandFragment
+* GenericCommandFragment: SearchResult should display BookEntry in proper color of way mark
+* WayMark command should display book entries with list of BookEntryCards
+* Remove Command.Search to remove @file:Suppress("unused")
 * add instrumented test for each command
 * add instrumented test for clear button
 * check exception handling in ExecuteOnClickListener.executeCommand
