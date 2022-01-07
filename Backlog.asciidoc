@@ -99,7 +99,6 @@
 
 = GenericCommandFragment
 * GenericCommandFragment: SearchResult should display BookEntry in proper color of way mark
-* WayMark command should display book entries with list of BookEntryCards
 * Remove Command.Search to remove @file:Suppress("unused")
 * add instrumented test for each command
 * add instrumented test for clear button
