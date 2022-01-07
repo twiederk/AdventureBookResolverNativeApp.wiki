@@ -13,6 +13,7 @@
 
 
 # To-Dos
+* sum up effort for each release
 
 
 
