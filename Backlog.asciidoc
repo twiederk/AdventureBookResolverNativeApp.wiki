@@ -56,8 +56,6 @@
 * drag'n'drop entries on image, in including edges
 
 === TraversalBookRenderer
-* draw below entries without children
-  * If node has no children you can move it to its sibling using the normal gap. Instead of the width of the sibling
 * render current path in TraversalBookRenderer
 * create test for TraveralBookRenderer with two smaller children above larger parent
 * create test for TraveralBookRenderer with smaller children of another smaller child above larger parent
