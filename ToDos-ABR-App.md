@@ -10,7 +10,8 @@
 
 
 ## Technical
-* create a test case where siblings to the left exist and the children are not allowed to break the wall
+* create all tests drawn on the note paper
+* add title of entries to all assert statements in test
 * what about leafs to the right of the graph
 
 
