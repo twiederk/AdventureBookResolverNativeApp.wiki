@@ -10,7 +10,8 @@
 
 
 ## Technical
-* centerAboveChildren should calculate childrenLeft and childrenRight from its direct deeper children and should not relay on return value. Maybe it is even possible not to change childrenLeft as return value so the returned childrenLeft and childrenRight values would show the coordinates of the whole branch.
+* create a test case where siblings to the left exist and the children are not allowed to break the wall
+* what about leafs to the right of the graph
 
 
 
