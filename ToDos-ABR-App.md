@@ -21,13 +21,12 @@
 
 
 # Know-How
-* sum up effort for each release
 
 
 
 
 # Ideas
-
+* sum up effort for each release
 
 
 
