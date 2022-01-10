@@ -13,10 +13,6 @@
 
 
 # To-Dos
-* one dir per graph containing doc and png file
-* create all tests drawn on the note paper
-  * tests should match numbered graphs
-* what about leafs to the right of the graph
 
 
 
@@ -27,6 +23,7 @@
 
 # Ideas
 * sum up effort for each release
+* TraversalBookRenderer: what about leafs to the right of the graph
 
 
 
