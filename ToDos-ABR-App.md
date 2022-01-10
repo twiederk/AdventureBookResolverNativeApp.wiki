@@ -13,6 +13,7 @@
 
 
 # To-Dos
+* search result must be scrollable
 * create all tests drawn on the note paper
 * add title of entries to all assert statements in test
 * what about leafs to the right of the graph
