@@ -1,9 +1,5 @@
 # Requirements
 ## Business
-* [DONE] draw below leafs, which are the first entry in the row
-* [DONE] bug: entry is not properly centered above its children
-* [DONE] bug: app crashes if image is to large to export to PNG
-* [DONE] WayMark command should display book entries with list of BookEntryCards
 
 
 
