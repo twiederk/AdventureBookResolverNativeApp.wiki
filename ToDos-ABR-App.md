@@ -7,7 +7,6 @@
 
 
 # To-Dos
-* Release
 
 
 
