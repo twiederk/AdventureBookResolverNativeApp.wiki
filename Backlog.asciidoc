@@ -1,6 +1,6 @@
 = Architecture
+* sum up effort for each release
 * clear view models after create or load book
-* Bug: export to PNG crashes if image is to large. Workaround: scale to smaller image size
 * Bug: App crashes when save of game fails, because of missing access rights
 * replace fragments with composables (screens)
   * use compose-navigation
@@ -17,6 +17,8 @@
 
 
 = Main Activity
+* Export of graph should reduce zoom automatically until it is small enough to export the graph
+* Export of graph should display file name of exported graph
 * load and save games only to internal files
 * save game by quitting the app and load game by starting/resuming the app
 ** check rights to access filesystem only by loading or saving a file
@@ -56,6 +58,9 @@
 * drag'n'drop entries on image, in including edges
 
 === TraversalBookRenderer
+* what about leaves to the right of the graph
+* Rename composable SearchResult with BookEntryList
+* use LazyColumn for SearchResult
 * render current path in TraversalBookRenderer
 * create test for TraveralBookRenderer with two smaller children above larger parent
 * create test for TraveralBookRenderer with smaller children of another smaller child above larger parent
