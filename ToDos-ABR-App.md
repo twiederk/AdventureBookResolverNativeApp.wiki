@@ -13,10 +13,6 @@
 
 
 # To-Dos
-* simplify graph template
-* add title of entries to all assert statements in test
-* overview over graphs
-* add numbers to graphs
 * one dir per graph containing doc and png file
 * create all tests drawn on the note paper
   * tests should match numbered graphs
