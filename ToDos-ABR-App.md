@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* search result must be scrollable
 * simplify graph template
 * add title of entries to all assert statements in test
 * overview over graphs
