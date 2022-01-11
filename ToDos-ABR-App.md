@@ -13,7 +13,7 @@
 
 
 # To-Dos
-* add lastest abr-core containg search by entry id
+* add lastest stable version of abr-core (2.2.0)
 
 
 
