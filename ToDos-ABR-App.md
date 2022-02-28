@@ -13,6 +13,8 @@
 
 # To-Dos
 * add lastest stable version of abr-core (2.2.0)
+  * => app build with a lot of warnings
+  * => instrumented tests doesn't execute anymore
 
 
 
