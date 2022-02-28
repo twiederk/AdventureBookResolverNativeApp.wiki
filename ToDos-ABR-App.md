@@ -5,7 +5,7 @@
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 * Rename composable SearchResult with BookEntryList
 * use LazyColumn for SearchResult
 
