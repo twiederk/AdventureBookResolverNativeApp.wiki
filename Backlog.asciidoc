@@ -94,11 +94,14 @@
 * expand path entry if touched, and display note and actions then
 
 == SolutionPanel
-* display list of way points at BookPanel (RecyclerView)
+* display way_mark in result list of unvisited entries
+* display list of way points at BookPanel
 ** information to display: title, id, note (expandable?)
-* delete way point with swipe action
+* add delete of way point
 * calculate solution in separate thread and display wait animation in the meanwhile
 * render an image of the calculated solution and display it
+* Bug: clear result list (compose) by pressing the execute button to avoid that text output is hidden behind compose result list
+
 
 = GenericCommandFragment
 * GenericCommandFragment: SearchResult should display BookEntry in proper color of way mark
