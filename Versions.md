@@ -1,8 +1,14 @@
+# Version 4.15.0 (03.03.2022)
+* Added search by entry id
+* Bug fix: App crashed when save of game failed
+
+
 # Version 4.14.0 (10.01.2022)
 * draw below leaves, which are the first entry in the row
 * bug fix: entry was not properly centered above its children
 * bug fix: app crashed if image was to large to export to PNG
 * way points are now displayed in a list where the way mark can be edited
+
 
 # Version 4.13.0 (05.01.2022)
 * Added search for book entries
