@@ -7,12 +7,13 @@
 ## Technical
 * [DONE] update dependencies
 * [DONE] Rename composable SearchResult with BookEntryList
-* use LazyColumn for SearchResult
+* [DONE] use LazyColumn for SearchResult
 
 
 
 # To-Dos
-
+DoD
+Release
 
 
 
