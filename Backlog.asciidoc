@@ -1,5 +1,6 @@
 = Architecture
 
+* add option to give feedback directly in the app
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
@@ -127,10 +128,11 @@
 * create manual
 
 == MVP
-** replace GenericCommandPanel with GUI (Create, Unvisited, Path, Run, Search, Roll die, Way points, Solve, Set way mark)
-** display of graph (must-have)
-** in-app payment (must-have)
-*** remove advertisement (non-consumable)
-*** empty book (consumable)
-* Firebase integration (must-have)
-* Advertisement (must-have)
+* option to give feedback
+* replace GenericCommandPanel with GUI (Create, Unvisited, Path, Run, Search, Roll die, Way points, Solve, Set way mark)
+* display of graph
+* in-app payment
+** remove advertisement (non-consumable)
+** empty book (consumable)
+* Firebase integration
+* Advertisement
