@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * display way_mark in result list of unvisited entries
-* Bug: clear result list (compose) by pressing the execute button to avoid that text output is hidden behind compose result list
+* [DONE] Bug: clear result list (compose) by pressing the execute button to avoid that text output is hidden behind compose result list
 
 
 
