@@ -6,8 +6,6 @@
 
 
 ## Technical
-* updated dependencies
-* remove one @Suppress warning
 
 
 
