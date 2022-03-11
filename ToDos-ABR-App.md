@@ -10,6 +10,8 @@
 
 
 # To-Dos
+- check column and rows video
+- check video about clipping a circle
 
 
 
