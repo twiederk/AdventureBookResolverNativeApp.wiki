@@ -10,8 +10,8 @@
 
 
 # To-Dos
-- check column and rows video
-- check video about clipping a circle
+* use LazyColumn in ActionList
+* implement ActionColorCompose to determine color of EntryIdView using colors of MaterialTheme
 
 
 
