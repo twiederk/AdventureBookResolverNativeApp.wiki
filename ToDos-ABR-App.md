@@ -11,6 +11,8 @@
 
 # To-Dos
 * add tests for composables
+* DoD
+* Release
 
 
 # Know-How
