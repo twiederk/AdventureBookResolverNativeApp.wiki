@@ -10,9 +10,7 @@
 
 
 # To-Dos
-* implement ActionColorCompose to determine color of EntryIdView using colors of MaterialTheme
-* remove clear button
-
+* add tests for composables
 
 
 # Know-How
@@ -20,6 +18,13 @@
 
 
 # Ideas
+* remove clear button
+* use BookEntryIdView for BookEntryCard
+* add "Way Point" button to display way points
+* add "Unvisited" button to display actions to unvisited entries
+* add search field and button to execute search
+* move GenericCommandPanel next to GraphPanel in tab order
+
 
 
 
