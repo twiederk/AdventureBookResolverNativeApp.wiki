@@ -10,6 +10,7 @@
 
 
 # To-Dos
+* Use MaterialTheme in Preview methods
 * use LazyColumn in ActionList
 * implement ActionColorCompose to determine color of EntryIdView using colors of MaterialTheme
 
