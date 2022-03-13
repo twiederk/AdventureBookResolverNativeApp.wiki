@@ -1,3 +1,8 @@
+# Version 4.15.0 (13.03.2022)
+* Display way mark in result list of unvisited entries
+* Bug fix: clear output of last command, before display output of next command
+
+
 # Version 4.15.0 (03.03.2022)
 * Added search by entry id
 * Bug fix: App crashed when save of game failed
