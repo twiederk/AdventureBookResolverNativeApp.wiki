@@ -42,7 +42,6 @@
 == EntryDialog
 * display icon when swiping to delete an action
 * select title of book entry when title is "untitled"
-* add WayMarkDropDown to allow to set way_mark of entry
 
 == GraphPanel
 * render shadow behind edges
@@ -106,7 +105,6 @@
 
 
 = GenericCommandFragment
-* move GenericCommandPanel next to GraphPanel in tab order
 * remove clear button
 * use BookEntryIdView for BookEntryCard
 * add "Way Point" button to display way points
