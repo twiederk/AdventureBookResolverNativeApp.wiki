@@ -1,6 +1,5 @@
 = Architecture
 
-* add option to give feedback directly in the app
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
@@ -43,6 +42,7 @@
 == EntryDialog
 * display icon when swiping to delete an action
 * select title of book entry when title is "untitled"
+* add WayMarkDropDown to allow to set way_mark of entry
 
 == GraphPanel
 * render shadow behind edges
@@ -106,10 +106,13 @@
 
 
 = GenericCommandFragment
+* move GenericCommandPanel next to GraphPanel in tab order
+* remove clear button
+* use BookEntryIdView for BookEntryCard
+* add "Way Point" button to display way points
+* add "Unvisited" button to display actions to unvisited entries
+* add search field and button to execute search
 * GenericCommandFragment: SearchResult should display BookEntry in proper color of way mark
-* Remove Command.Search to remove @file:Suppress("unused")
-* add instrumented test for each command
-* add instrumented test for clear button
 * check exception handling in ExecuteOnClickListener.executeCommand
 * for each command create ideas how to replace it and on which panel it should be displayed
 ** Create
