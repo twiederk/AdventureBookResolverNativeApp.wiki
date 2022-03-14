@@ -6,7 +6,13 @@
 
 
 ## Technical
-* Remove AlertDialog from EntryDialog
+* Display EntryScreen or GraphView
+* Convert EntryDialog to EntryScreen using Compose (removes AlertDialog)
+  * Convert title
+  * Convert id
+  * Convert note
+  * Convert recycler view of action to Compose (LazyColumn)
+  * Replace swipe action to delete action with simple trash can button/icon
 
 
 
