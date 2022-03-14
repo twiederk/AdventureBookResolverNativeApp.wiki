@@ -6,8 +6,6 @@
 
 
 ## Technical
-* update dependencies
-* remove one @Suppress
 
 
 
