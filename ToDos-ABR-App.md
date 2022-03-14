@@ -6,6 +6,7 @@
 
 
 ## Technical
+* Remove AlertDialog from EntryDialog
 
 
 
