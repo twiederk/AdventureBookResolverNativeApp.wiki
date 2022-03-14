@@ -16,6 +16,7 @@
   * Convert recycler view of action to Compose (LazyColumn)
   * Replace swipe action to delete action with simple trash can button/icon
   * remove EntryDialog
+  * remove dialog_entry.xml
   * remove EntryDialog tests
 
 
