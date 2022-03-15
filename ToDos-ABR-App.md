@@ -6,6 +6,11 @@
 
 
 ## Technical
+
+
+
+
+# To-Dos
 * Convert EntryDialog to EntryScreen using Compose (removes AlertDialog)
   * Use ViewModel
   * Add Preview
@@ -18,10 +23,9 @@
   * remove EntryDialog
   * remove dialog_entry.xml
   * remove EntryDialog tests
-
-
-
-# To-Dos
+  * Tests
+    * KoinConfiguration
+    * BookEntryViewModel
 
 
 
