@@ -12,11 +12,8 @@
 
 # To-Dos
 * Convert EntryDialog to EntryScreen using Compose (removes AlertDialog)
-  * Use ViewModel
-  * Add Preview
-  * Add tests
-  * Convert title
-  * Convert id
+  * GraphView requires repaint event to update graph
+  * title must be fully selected to be replaced easily
   * Convert note
   * Convert recycler view of action to Compose (LazyColumn)
   * Replace swipe action to delete action with simple trash can button/icon
