@@ -12,6 +12,7 @@
 
 # To-Dos
 * Convert recycler view of action to Compose (LazyColumn)
+  * Create ActionMoveCard and ActionMoveList
   * display label of action
   * display button with target entry id
     * onClick -> move to target entry
