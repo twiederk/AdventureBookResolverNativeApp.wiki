@@ -12,11 +12,10 @@
 
 # To-Dos
 * Convert recycler view of action to Compose (LazyColumn)
-  * Create ActionMoveCard and ActionMoveList
   * display trash can to delete action
     * onClick -> delete action
 * Add check to close and save entry
-* remove text ENTRY_SCREEN wi
+* Support back action to get back to graph and not to close the app
 * GraphView requires repaint event to update graph
 * title must be fully selected to be replaced easily
 * size of note must be set
