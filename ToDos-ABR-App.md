@@ -15,6 +15,8 @@
   * Create ActionMoveCard and ActionMoveList
   * display trash can to delete action
     * onClick -> delete action
+* Add check to close and save entry
+* remove text ENTRY_SCREEN wi
 * GraphView requires repaint event to update graph
 * title must be fully selected to be replaced easily
 * size of note must be set
