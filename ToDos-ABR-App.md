@@ -11,6 +11,7 @@
 
 
 # To-Dos
+* fix instrumented tests
 * remove EntryDialog
 * remove dialog_entry.xml
 * remove EntryDialog tests
