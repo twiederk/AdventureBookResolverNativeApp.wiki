@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* GraphView requires repaint event to update graph
 * title must be fully selected to be replaced easily
 * remove EntryDialog
 * remove dialog_entry.xml
