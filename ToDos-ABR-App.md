@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* title must be fully selected to be replaced easily
 * remove EntryDialog
 * remove dialog_entry.xml
 * remove EntryDialog tests
@@ -26,6 +25,8 @@
 
 
 # Ideas
+* EntryScreen
+  * title must be fully selected to be replaced easily
 
 
 
