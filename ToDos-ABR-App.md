@@ -11,8 +11,6 @@
 
 
 # To-Dos
-* remove all components of EntryDialog
-  * ActionRecyclerView.kt
 * Tests
   * KoinConfiguration
   * BookEntryViewModel
