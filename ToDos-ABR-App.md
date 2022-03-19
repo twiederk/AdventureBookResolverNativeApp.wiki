@@ -12,9 +12,6 @@
 
 # To-Dos
 * Tests
-  * Game.getActions()
-  * ActionMoveList composable
-  * ActionMoveCard composable
   * EntryScreen
   * KoinConfiguration
   * BookEntryViewModel
