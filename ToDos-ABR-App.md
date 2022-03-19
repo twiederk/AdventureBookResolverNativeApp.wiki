@@ -20,6 +20,7 @@
 
 
 # Ideas
+* create package for every screen
 * EntryScreen
   * title must be fully selected to be replaced easily
 * drop FragmentViewPager
