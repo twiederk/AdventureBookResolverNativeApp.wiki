@@ -13,11 +13,10 @@
 # To-Dos
 * Tests
   * EntryScreen
-  * KoinConfiguration
   * BookEntryViewModel
   * EntryScreenViewModel
   * GraphViewTouchEventHandler.actionDown show EntryScreen
-  * KoinConfiguration with EntryScreenViewModel
+
 
 
 # Know-How
