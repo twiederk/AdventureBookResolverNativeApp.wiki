@@ -3,8 +3,8 @@
 * all code changes committed
 * all unit and instrumentation tests are green
   * unit tests: 177 / 177
-  * coverage: Class: 45% | Method: 51% | Line: 28% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
-  * instrumented tests: 38 / 38
+  * coverage: Class: 33% | Method: 45% | Line: 21% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
+  * instrumented tests: 36 / 36
 * squashed to one commit
 * merged into master branch!!!
 * released version from master branch (remove -SNAPSHOT in build.gradle (app))
