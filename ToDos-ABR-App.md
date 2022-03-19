@@ -1,7 +1,5 @@
 # Requirements
 ## Business
-* [DONE] move GenericCommandPanel next to GraphPanel in tab order
-* [DONE] add WayMarkDropDown to allow to set way_mark of entry
 
 
 
@@ -11,8 +9,7 @@
 
 
 # To-Dos
-* DoD
-* Release
+
 
 
 # Know-How
