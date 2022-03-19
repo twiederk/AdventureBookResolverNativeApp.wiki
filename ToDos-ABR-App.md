@@ -12,9 +12,15 @@
 
 # To-Dos
 * Tests
+  * Game.getActions()
+  * ActionMoveList composable
+  * ActionMoveCard composable
+  * EntryScreen
   * KoinConfiguration
   * BookEntryViewModel
-
+  * EntryScreenViewModel
+  * GraphViewTouchEventHandler.actionDown show EntryScreen
+  * KoinConfiguration with EntryScreenViewModel
 
 
 # Know-How
