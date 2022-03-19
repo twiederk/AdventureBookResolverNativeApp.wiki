@@ -11,10 +11,8 @@
 
 
 # To-Dos
-* Tests
-  * EntryScreen
-  * GraphViewTouchEventHandler.actionDown show EntryScreen
-
+* DoD
+* Release
 
 
 # Know-How
