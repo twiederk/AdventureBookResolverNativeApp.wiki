@@ -1,4 +1,9 @@
-# Version 4.15.0 (13.03.2022)
+# Version 4.17.0 (19.03.2022)
+* Created EntryScreen with WayMarkDropDown.
+* Moved GenericCommandPanel next to GraphPanel in tab order.
+
+
+# Version 4.16.0 (13.03.2022)
 * Display way mark in result list of unvisited entries
 * Bug fix: clear output of last command, before display output of next command
 
