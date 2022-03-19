@@ -13,7 +13,6 @@
 # To-Dos
 * Tests
   * EntryScreen
-  * EntryScreenViewModel
   * GraphViewTouchEventHandler.actionDown show EntryScreen
 
 
