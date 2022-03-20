@@ -46,7 +46,6 @@
 == AddActionDialog
 
 == EntryScreen
-* select title of book entry when title is "untitled"
 
 == GraphPanel
 * render shadow behind edges
