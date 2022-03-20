@@ -5,7 +5,6 @@
 
 
 ## Technical
-* is it possible to access TextFieldValue of TextField in onFocusChange and set its selection?
 
 
 
