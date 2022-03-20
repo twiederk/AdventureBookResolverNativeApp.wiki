@@ -1,6 +1,7 @@
 # Requirements
 ## Business
-
+* select whole text when entry title textfield gets focus
+* add IME Action done to close EntryScreen
 
 
 ## Technical
