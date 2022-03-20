@@ -1,3 +1,8 @@
+# Version 4.18.0 (20.03.2022)
+* Added selection of whole title in EntryScreen
+* Added done IME action to title to close EntryScreen
+
+
 # Version 4.17.0 (19.03.2022)
 * Created EntryScreen with WayMarkDropDown.
 * Moved GenericCommandPanel next to GraphPanel in tab order.
