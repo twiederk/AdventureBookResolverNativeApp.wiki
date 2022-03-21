@@ -10,7 +10,7 @@
 * released version from master branch (remove -SNAPSHOT in build.gradle (app))
 * deleted feature branch
 * pushed to GitHub
-* turned requirements into features of version
+* turned requirements into features of [version](https://github.com/twiederk/AdventureBookResolverNativeApp/wiki/Versions)
 * send ideas to backlog
 * send Know-How links to OnlineKnowHowList project
 
