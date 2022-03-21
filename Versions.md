@@ -1,3 +1,7 @@
+# Version 4.18.1 (21.03.2022)
+* Bug fix: old title was displayed in entry screen
+
+
 # Version 4.18.0 (20.03.2022)
 * Added selection of whole title in EntryScreen
 * Added done IME action to title to close EntryScreen
