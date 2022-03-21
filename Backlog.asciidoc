@@ -46,6 +46,8 @@
 == AddActionDialog
 
 == EntryScreen
+* Bug: Entry title isn't selected the first time when Entry Screen is called
+
 
 == GraphPanel
 * render shadow behind edges
