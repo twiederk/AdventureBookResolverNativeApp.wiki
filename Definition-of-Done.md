@@ -11,6 +11,6 @@
 * deleted feature branch
 * pushed to GitHub
 * turned requirements into features of [version](https://github.com/twiederk/AdventureBookResolverNativeApp/wiki/Versions)
-* send ideas to backlog
+* send ideas to [backlog](https://github.com/twiederk/AdventureBookResolverNativeApp/wiki/Backlog)
 * send Know-How links to OnlineKnowHowList project
 
