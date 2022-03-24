@@ -44,8 +44,11 @@
 = GraphFragment
 
 == AddActionDialog
+* use compose instead of view system
+
 
 == EntryScreen
+* allow to add actions to entry
 * Bug: Entry title isn't selected the first time when Entry Screen is called
 
 
