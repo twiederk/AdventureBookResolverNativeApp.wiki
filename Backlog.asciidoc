@@ -118,6 +118,7 @@
 * use BookEntryIdView for BookEntryCard
 * add "Way Point" button to display way points
 * add "Unvisited" button to display actions to unvisited entries
+* add "Run" button to run to entry
 * add search field and button to execute search
 * GenericCommandFragment: SearchResult should display BookEntry in proper color of way mark
 * check exception handling in ExecuteOnClickListener.executeCommand
