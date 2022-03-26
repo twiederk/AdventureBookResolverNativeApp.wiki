@@ -1,3 +1,7 @@
+# Version 4.19.0 (26.03.2022)
+* Added display of entry id to entry screen
+
+
 # Version 4.18.1 (21.03.2022)
 * Bug fix: old title was displayed in entry screen
 
