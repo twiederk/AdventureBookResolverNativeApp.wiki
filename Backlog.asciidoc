@@ -115,6 +115,7 @@
 
 
 = GenericCommandFragment
+* open EntryScreen from search result by touching one search result
 * remove clear button
 * use BookEntryIdView for BookEntryCard
 * add "Way Point" button to display way points
