@@ -10,6 +10,9 @@
 
 
 # To-Dos
+* Mockup: 
+  Calculating Solution
+  2.000 =========> 10.000
 * display SolutionProgressBar in GenericCommandPanel while solution is calculated
 * display solution of calculation in GenericCommandPanel
 * add data to for SolutionProgressBar to GenericCommandViewModel
