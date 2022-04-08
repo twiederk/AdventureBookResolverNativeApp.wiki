@@ -10,7 +10,10 @@
 
 
 # To-Dos
-* create GUI using jetpack compose based on Mockup to display feedback while calculating solution
+* display SolutionProgressBar in GenericCommandPanel while solution is calculated
+* display solution of calculation in GenericCommandPanel
+* add data to for SolutionProgressBar to GenericCommandViewModel
+* update data for SolutionProgressBar to GenericCommandViewModel while solution is calculated
 
 
 
