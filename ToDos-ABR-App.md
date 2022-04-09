@@ -13,10 +13,6 @@
 * Mockup: 
   Calculating Solution
   2.000 =========> 10.000
-* display SolutionProgressBar in GenericCommandPanel while solution is calculated
-* display solution of calculation in GenericCommandPanel
-* add data to for SolutionProgressBar to GenericCommandViewModel
-* update data for SolutionProgressBar to GenericCommandViewModel while solution is calculated
 
 
 
@@ -25,3 +21,4 @@
 
 
 # Ideas
+* display SolutionProgressBar in red if no solution is found, in green if solution is found
