@@ -10,9 +10,14 @@
 
 
 # To-Dos
-* Mockup: 
-  Calculating Solution
-  2.000 =========> 10.000
+* display remainingCombinations and maxCombinations with thousand point (1.000)
+* calculate progress in SolutionProgressBar
+  * remove argument progress
+  * remove progress from GenericCommandViewModel
+* display SolutionProgressBar only when SolveCommand is execute
+* display solution below SolutionProgressBar after calculation 
+* separate each composable of SolutionProgressBar in separate composable function
+* Add tests GenericCommandViewModel, SolutionProgressBar
 
 
 
