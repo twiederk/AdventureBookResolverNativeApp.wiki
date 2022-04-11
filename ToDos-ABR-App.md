@@ -10,9 +10,6 @@
 
 
 # To-Dos
-* calculate progress in SolutionProgressBar
-  * remove argument progress
-  * remove progress from GenericCommandViewModel
 * display SolutionProgressBar only when SolveCommand is execute
 * display solution below SolutionProgressBar after calculation 
 * separate each composable of SolutionProgressBar in separate composable function
