@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* display SolutionProgressBar only when SolveCommand is execute
 * display solution below SolutionProgressBar after calculation 
 * separate each composable of SolutionProgressBar in separate composable function
 * display exception in GenericCommandPanel if one occurs while calculation solution
