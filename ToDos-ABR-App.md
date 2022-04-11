@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* display remainingCombinations and maxCombinations with thousand point (1.000)
 * calculate progress in SolutionProgressBar
   * remove argument progress
   * remove progress from GenericCommandViewModel
