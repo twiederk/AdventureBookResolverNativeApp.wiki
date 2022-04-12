@@ -10,10 +10,6 @@
 
 
 # To-Dos
-* Add tests
-  * GenericCommandViewModel
-    * execute => separte class?
-  * ExecuteOnClickListener, ExecuteOnClickListenerTest
 * display solution below SolutionProgressBar after calculation 
 * display exception in GenericCommandPanel if one occurs while calculation solution
 
