@@ -12,8 +12,6 @@
 # To-Dos
 * Add tests
   * GenericCommandViewModel
-    * onMaxCombinationsChange
-    * onRemainingCombinationsChange
     * execute => separte class?
   * ExecuteOnClickListener, ExecuteOnClickListenerTest
 * display solution below SolutionProgressBar after calculation 
