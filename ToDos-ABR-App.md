@@ -10,9 +10,13 @@
 
 
 # To-Dos
+* Add tests
+  * ComposeBookSolveListener, ComposeBookSolveListenerTest
+  * ExecuteOnClickListener, ExecuteOnClickListenerTest
+  * GenericCommandViewModel
 * display solution below SolutionProgressBar after calculation 
 * display exception in GenericCommandPanel if one occurs while calculation solution
-* Add tests GenericCommandViewModel, SolutionProgressBar
+
 
 
 
