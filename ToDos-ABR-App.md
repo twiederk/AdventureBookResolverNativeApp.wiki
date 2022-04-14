@@ -12,7 +12,7 @@
 # To-Dos
 * display solution below SolutionProgressBar after calculation 
   * fix overlapping of SolutionProgressBar and SolutionList
-  * check how more than one solution gets displayed
+  * display number of found solutions
   * clearOutput should also clear solutionList in GenericCommandViewModel
 * display exception in GenericCommandPanel if one occurs while calculation solution
 
