@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* display feedback while calculating solution
+* [DONE] display feedback while calculating solution
 
 
 
@@ -10,7 +10,8 @@
 
 
 # To-Dos
-* display exception in GenericCommandPanel if one occurs while calculation solution
+* DoD
+* Release
 
 
 
