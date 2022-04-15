@@ -11,7 +11,7 @@
 
 # To-Dos
 * DoD
-* Release
+* Install on smartphone
 
 
 
