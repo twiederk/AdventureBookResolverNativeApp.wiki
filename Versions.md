@@ -1,3 +1,7 @@
+# Version 4.20.0 (16.04.2022)
+* Provide feedback while calculating solution
+
+
 # Version 4.19.0 (26.03.2022)
 * Added display of entry id to entry screen
 
