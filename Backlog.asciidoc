@@ -107,6 +107,7 @@
 * expand path entry if touched, and display note and actions then
 
 == SolutionPanel
+* display SolutionProgressBar in red if no solution is found, in green if solution is found
 * display list of way points at BookPanel
 ** information to display: title, id, note (expandable?)
 * add delete of way point
