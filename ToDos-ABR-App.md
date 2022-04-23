@@ -7,12 +7,12 @@
 
 ## Technical
 * [DONE] use latested BookSolver of abr-core
-* update dependencies
+* [DONE] update dependencies
 
 
 
 # To-Dos
-* update dependencies
+* DoD
 
 
 
