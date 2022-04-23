@@ -1,3 +1,7 @@
+# Version 4.21.0 (23.04.2022)
+* Added new ValidationBookSolver with optimized calculation of solution
+
+
 # Version 4.20.0 (16.04.2022)
 * Provide feedback while calculating solution
 
