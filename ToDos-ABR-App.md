@@ -10,8 +10,11 @@
 * update dependencies
 
 
+
 # To-Dos
+* DoR
 * use latested BookSolver of abr-core
+* update dependencies
 
 
 
