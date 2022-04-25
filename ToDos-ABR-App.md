@@ -22,3 +22,5 @@
 
 
 # Ideas
+* Add shadow to EntryIdView
+
