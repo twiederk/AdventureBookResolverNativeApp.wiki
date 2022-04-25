@@ -117,6 +117,8 @@
 
 
 = GenericCommandFragment
+* each BookEntry in a list should look the same through out the app
+** By touching BookEntry in a list you alway open the EntryScreen to edit the BookEntry
 * open EntryScreen from search result by touching one search result
 * remove clear button
 * use BookEntryIdView for BookEntryCard
