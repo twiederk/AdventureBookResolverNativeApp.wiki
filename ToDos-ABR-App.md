@@ -11,8 +11,8 @@
 
 
 # To-Dos
-* DoR
-* use latest version of ABR framework
+* implement BookSolverListener.foundSolution
+* remove Log to console in BookSolverListener
 * update dependencies
 * Display all way points of solution
 * Display number of solutions while calculating
