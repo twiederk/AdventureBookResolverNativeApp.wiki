@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* Display all way points of solution
-* Display number of solutions while calculating
+* [DONE] Display all way points of solution
+* [DONE] Display number of solutions while calculating
 
 
 
@@ -11,12 +11,7 @@
 
 
 # To-Dos
-* create mockup for SolutionScreen
-* implement BookSolverListener.foundSolution
-* remove Log to console in BookSolverListener
 * update dependencies
-* Display all way points of solution
-* Display number of solutions while calculating
 
 
 
