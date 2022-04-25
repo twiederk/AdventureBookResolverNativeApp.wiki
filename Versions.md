@@ -1,3 +1,8 @@
+# Version 2.5.0 (25.04.2022)
+* Display all entries of solution not only way points
+* Display number of solution while calculating permutations
+
+
 # Version 4.21.0 (23.04.2022)
 * Added new ValidationBookSolver with optimized calculation of solution
 
