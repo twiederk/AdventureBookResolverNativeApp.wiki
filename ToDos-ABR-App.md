@@ -6,12 +6,14 @@
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 
 
 
 # To-Dos
-* update dependencies
+* use latest stable version of abr-framework
+* DoD
+* Install
 
 
 
