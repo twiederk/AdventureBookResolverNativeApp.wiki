@@ -49,6 +49,7 @@
 
 == EntryScreen
 * display entry id
+* add shadow to EntryIdView
 * allow to add actions to entry
 * Bug: Entry title isn't selected the first time when Entry Screen is called
 
