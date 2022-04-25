@@ -11,6 +11,7 @@
 
 
 # To-Dos
+* create mockup for SolutionScreen
 * implement BookSolverListener.foundSolution
 * remove Log to console in BookSolverListener
 * update dependencies
