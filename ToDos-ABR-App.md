@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* use latest stable version of abr-framework
 * DoD
 * Install
 
