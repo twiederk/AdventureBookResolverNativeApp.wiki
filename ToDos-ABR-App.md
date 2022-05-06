@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 ### Main Activity
-* remove clear history from main menu
+* [DONE] remove clear history from main menu
 
 ### GenericCommandFragment
 * replace all view stack components with composables
