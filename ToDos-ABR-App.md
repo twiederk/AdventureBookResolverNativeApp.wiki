@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* DoR
-* remove clear history from main menu
 * replace commands in drop down view with composables
   * add "Way Point" button to display way points
   * add "Unvisited" button to display actions to unvisited entries
