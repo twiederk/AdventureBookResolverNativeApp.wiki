@@ -34,7 +34,6 @@
 * add export and import functionality
 ** request permissions only where it is needed
 ** rename load/save to export/import and keep them in Generic command panel
-* remove clear history from main menu
 * create instrumented test for restart from option menu
 * extract option menu handling to separate class
 * remove MainActivity onCreateOptionsMenu and onOptionsItemSelected
@@ -120,21 +119,9 @@
 * each BookEntry in a list should look the same through out the app
 ** By touching BookEntry in a list you alway open the EntryScreen to edit the BookEntry
 * open EntryScreen from search result by touching one search result
-* remove clear button
 * use BookEntryIdView for BookEntryCard
-* add "Way Point" button to display way points
-* add "Unvisited" button to display actions to unvisited entries
-* add "Run" button to run to entry
-* add search field and button to execute search
 * GenericCommandFragment: SearchResult should display BookEntry in proper color of way mark
 * check exception handling in ExecuteOnClickListener.executeCommand
-* for each command create ideas how to replace it and on which panel it should be displayed
-** Create
-** Unvisited
-** Path
-** Run
-** Search
-** RollDie: may be same way like Titan Companion (sandwich menu) and dialog to display result
 
 
 = Sales
