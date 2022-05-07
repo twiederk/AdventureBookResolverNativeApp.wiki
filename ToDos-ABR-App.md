@@ -17,8 +17,8 @@
     * Create:
       * needs book title as argument
     * Path:
-      ** add "Path" button to display way points
-      ** display path with BookEntryList
+      * add "Path" button to display way points
+      * display path with BookEntryList
     * RollDie: may be same way like Titan Companion (sandwich menu) and dialog to display result
     * Run
       * needs entry id as argument
