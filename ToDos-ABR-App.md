@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* replace clear button with composable
 * replace execute button with composable
 * replace output area with composable
 * replace argument EditText with composable
