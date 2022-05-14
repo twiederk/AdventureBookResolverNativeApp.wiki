@@ -14,9 +14,9 @@
 
 
 # To-Dos
+* replace argument EditText with composable
 * replace execute button with composable
 * replace output area with composable
-* replace argument EditText with composable
 * replace commands in drop down view with composables
   * replace with button (solve, unvisited, way points and path)
   * use same composable to display book entries
