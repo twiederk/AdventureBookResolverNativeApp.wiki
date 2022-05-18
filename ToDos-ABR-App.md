@@ -19,7 +19,6 @@
   * replace with button (solve, unvisited, way points and path)
   * use same composable to display book entries
   * Path needs to be changed from output of string to output of List<BookEntry>
-* replace command spinner with drop down composable containing
   * Create: needs book title as argument
   * Search: needs search string as argument
   * Run: needs entry id as argument
