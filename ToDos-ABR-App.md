@@ -14,8 +14,8 @@
 
 
 # To-Dos
-* replace output area with composable
-* remove GenericCommandPanel
+* remove view output area and use composable output area instead
+* remove GenericCommandPanel and all unnecessary view stack components
 * inject Game in GenericCommandViewModel instead of GenericCommandPanel
 * replace commands in drop down view with composables
   * replace with button (solve, unvisited, way points and path)
