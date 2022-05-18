@@ -16,6 +16,7 @@
 # To-Dos
 * replace output area with composable
 * remove GenericCommandPanel
+* inject Game in GenericCommandViewModel instead of GenericCommandPanel
 * replace commands in drop down view with composables
   * replace with button (solve, unvisited, way points and path)
   * use same composable to display book entries
