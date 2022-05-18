@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* remove view output area and use composable output area instead
 * remove GenericCommandPanel and all unnecessary view stack components
 * replace commands in drop down view with composables
   * replace with button (solve, unvisited, way points and path)
