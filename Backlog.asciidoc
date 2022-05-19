@@ -5,13 +5,12 @@
 * drop InventoryFragment
 * create GraphScreen => drop GraphFragment
 * create SolutionScreen => drop GenericCommandFragment
-* use compose navigation
+* replace fragments with composables (screens)
+  * use compose-navigation
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
 * clear view models after create or load book
-* replace fragments with composables (screens)
-  * use compose-navigation
 * replace panels with composable
 * replace panel.update with observation of viewModel (LiveData or State)
 * getExternalStoragePublicDirectory(String!): File! is deprecated
