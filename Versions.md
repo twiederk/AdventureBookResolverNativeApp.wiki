@@ -1,4 +1,9 @@
-# Version 2.5.0 (25.04.2022)
+# Version 4.23.0 (19.05.2022)
+* Replace all view stack components with composables (GenericCommandFragment)
+* Remove clear history from main menu
+
+
+# Version 4.22.0 (25.04.2022)
 * Display all entries of solution not only way points
 * Display number of solution while calculating permutations
 
