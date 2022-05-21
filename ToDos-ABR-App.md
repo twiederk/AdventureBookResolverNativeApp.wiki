@@ -12,7 +12,7 @@
 
 # To-Dos
 * create book using main menu
-* remove billing from main menu
+  * create BookScreen
 * remove create command from CommandDropDown
 
 
