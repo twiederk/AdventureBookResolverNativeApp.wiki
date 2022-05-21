@@ -1,9 +1,8 @@
 # Requirements
 ## Business
-* add buttons for path, way points, unvisited and solve
 
 ## Technical
-* [DONE] update dependencies
+* update dependencies
 
 
 
