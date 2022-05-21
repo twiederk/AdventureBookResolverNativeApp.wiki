@@ -1,4 +1,5 @@
 = Architecture
+* Game is Repository
 * create package for every screen
 * drop FragmentViewPager
 * drop PlayerFragment
@@ -101,6 +102,13 @@
 
 
 = GenericCommandFragment
+* replace commands in drop down view with composables
+  * use same composable to display book entries
+    * touch on BookEntry opens EntryScreen
+  * Create: needs book title as argument (=> move to main menu)
+  * Search: needs search string as argument (=> rename execute button to search button)
+  * Run: needs entry id as argument (maybe an option on BookEntryScreen)
+  * Roll die: needs number of dies and bonus as argument (offer buttons)
 * each BookEntry in a list should look the same through out the app
 ** By touching BookEntry in a list you alway open the EntryScreen to edit the BookEntry
 * open EntryScreen from search result by touching one search result
