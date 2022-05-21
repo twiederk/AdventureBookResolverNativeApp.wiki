@@ -11,7 +11,6 @@
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
-* clear view models after create or load book
 * replace panels with composable
 * replace panel.update with observation of viewModel (LiveData or State)
 * getExternalStoragePublicDirectory(String!): File! is deprecated
@@ -105,7 +104,6 @@
 * replace commands in drop down view with composables
   * use same composable to display book entries
     * touch on BookEntry opens EntryScreen
-  * Create: needs book title as argument (=> move to main menu)
   * Search: needs search string as argument (=> rename execute button to search button)
   * Run: needs entry id as argument (maybe an option on BookEntryScreen)
   * Roll die: needs number of dies and bonus as argument (offer buttons)
@@ -126,7 +124,7 @@
 
 == MVP
 * option to give feedback
-* replace GenericCommandPanel with GUI (Create, Unvisited, Path, Run, Search, Roll die, Way points, Solve, Set way mark)
+* replace GenericCommandPanel with GUI (Create, Run, Search, Roll die)
 * display of graph
 * in-app payment
 ** remove advertisement (non-consumable)
