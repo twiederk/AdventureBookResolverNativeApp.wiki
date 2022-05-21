@@ -11,7 +11,9 @@
 
 
 # To-Dos
-
+* create book using main menu
+* remove billing from main menu
+* remove create command from CommandDropDown
 
 
 # Know-How
