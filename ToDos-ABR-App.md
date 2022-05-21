@@ -12,10 +12,10 @@
 
 # To-Dos
 * create book using main menu
-  * Mockup for BookScreen
-  * add BookScreenComposeTest
-  * implement BookScreen
-  * close BookScreen
+  * Mockup for CreateBookScreen
+  * add CreateBookScreenComposeTest
+  * implement CreateBookScreen
+  * close CreateBookScreen
 * remove create command from CommandDropDown
 
 
