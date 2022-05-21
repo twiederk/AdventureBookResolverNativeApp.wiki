@@ -8,7 +8,6 @@
 
 
 # To-Dos
-* Path needs to be changed from output of string to output of List<BookEntry>
 * replace commands in drop down view with composables
   * use same composable to display book entries
     * touch on BookEntry opens EntryScreen
