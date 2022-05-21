@@ -1,3 +1,7 @@
+# Version 4.24.0 (21.05.2022)
+* Added buttons for path, way points, unvisited and solve (GenericCommandFragment)
+
+
 # Version 4.23.0 (19.05.2022)
 * Replace all view stack components with composables (GenericCommandFragment)
 * Remove clear history from main menu
