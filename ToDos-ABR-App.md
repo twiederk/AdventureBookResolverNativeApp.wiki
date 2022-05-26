@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Replace create command from CommandDropDown with create of main menu
+* [DONE] Replace create command from CommandDropDown with create of main menu
 * clear view models after create or load book
 
 
@@ -11,7 +11,7 @@
 
 
 # To-Dos
-* remove create command from CommandDropDown
+* clear view models after create or load book
 
 
 
