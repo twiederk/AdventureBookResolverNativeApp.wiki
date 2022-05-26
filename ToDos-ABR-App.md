@@ -2,7 +2,7 @@
 ## Business
 * rename execute button to search button
 * remove CommandDropDown
-* add buttons roll 1d6 and roll 2d6
+* [DONE] add buttons roll 1d6 and roll 2d6
 
 
 
