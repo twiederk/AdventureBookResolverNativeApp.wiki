@@ -5,7 +5,7 @@
 * [DONE] add buttons roll 1d6 and roll 2d6
 * each BookEntry in a list should look the same through out the app
   * use BookEntryIdView for BookEntryCard
-  * remove BookEntryViewModel
+  * [DONE] remove BookEntryViewModel
   * open EntryScreen by touching BookEntry in list
 
 
