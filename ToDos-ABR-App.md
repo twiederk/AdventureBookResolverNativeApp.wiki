@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* clear view models after create or load book
 
 
 
