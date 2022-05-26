@@ -1,3 +1,7 @@
+# Version 4.25.0 (26.05.2022)
+* Create book from main menu with CreateBookScreen
+
+
 # Version 4.24.0 (21.05.2022)
 * Added buttons for path, way points, unvisited and solve (GenericCommandFragment)
 
