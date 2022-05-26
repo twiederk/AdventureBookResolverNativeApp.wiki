@@ -6,7 +6,7 @@
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 
 
 
