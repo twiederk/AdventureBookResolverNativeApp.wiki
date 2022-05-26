@@ -10,12 +10,13 @@
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 
 
 
 # To-Dos
-
+* DoD
+* Release
 
 
 # Know-How
