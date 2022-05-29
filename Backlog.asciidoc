@@ -1,4 +1,8 @@
 = Architecture
+* Create CreateAction composable and call it by pressing the add button (fab)
+* Create toolbar
+* Add Old Graph view to Composable
+* Replace GraphViewFragment with composable 
 * Game is Repository
 * create package for every screen
 * drop FragmentViewPager
@@ -46,6 +50,7 @@
 
 
 == EntryScreen
+* add run command to BookEntryScreen
 * display entry id
 * add shadow to EntryIdView
 * allow to add actions to entry
@@ -100,7 +105,9 @@
 * swiping between the tabs could accidentically delete an item from the inventory recycler view
 
 
-= GenericCommandFragment
+= SolutionScreen
+* Replace every name containg Generic with Solution
+* open EntryScreen by touching BookEntry in BookEntryList
 * display SolutionProgressBar in red if no solution is found, in green if solution is found
 * render an image of the calculated solution and display it
 
