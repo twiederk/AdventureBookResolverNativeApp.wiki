@@ -1,31 +1,29 @@
 = Architecture
 
-* Create CreateAction composable and call it by pressing the add button (fab)
 * Create toolbar
 * Add Old Graph view to Composable
 * Replace GraphViewFragment with composable 
-* Game is Repository
 * create package for every screen
 * drop FragmentViewPager
 * drop PlayerFragment
 * drop InventoryFragment
 * create GraphScreen => drop GraphFragment
 * create SolutionScreen => drop GenericCommandFragment
+* use compose-navigation
 * replace fragments with composables (screens)
-** use compose-navigation
+* replace panels with composable
+* use tabs as headings for fragments (tabbed activity)
+* replace panel.update with observation of viewModel (LiveData or State)
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
-* replace panels with composable
-* replace panel.update with observation of viewModel (LiveData or State)
 * getExternalStoragePublicDirectory(String!): File! is deprecated
 * save book to cloud instead of download directory
 * allow to select different BookRenderer implementations
-* use tabs as headings for fragments (tabbed activity)
 * replace Action with LabeledEdge (access protected source and dest)
 * allow roll die everywhere in the app
-* use same naming convention for all tests
 * check layout of Titan Companion app
+* Game is Repository
 
 
 = Main Activity
