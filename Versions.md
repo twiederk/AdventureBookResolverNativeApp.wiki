@@ -1,3 +1,9 @@
+# Version 4.26.0 (29.05.2022)
+* Added roll die buttons 
+* Removed command drop down
+* Simplified list of book entries
+
+
 # Version 4.25.0 (26.05.2022)
 * Create book from main menu with CreateBookScreen
 
