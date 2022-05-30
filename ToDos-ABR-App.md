@@ -10,6 +10,11 @@
 
 
 # To-Dos
+* create Mockup
+* implement compose test
+* implement CreateActionScreen using preview
+* implement CreateActionScreenViewModelTest
+* implement CreateActionScreenViewModel
 
 
 
