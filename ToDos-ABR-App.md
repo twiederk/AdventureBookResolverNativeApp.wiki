@@ -12,6 +12,11 @@
 # To-Dos
 * implement validation
 ```
+    fun `if label is empty do not add an action`() {
+    fun `if id is empty do not add an action`() {
+    fun `if id is same as current entry do not add an action`() {
+    fun `add action`() {
+
     private fun isDataValidToCreateAction(actionLabel: String, actionId: String) =
         actionLabel.isNotEmpty() && actionId.isNotEmpty() && actionId.toInt() != game.book.getEntryId()
 
@@ -22,6 +27,7 @@
         return ""
     }
 ```
+
 
 
 # Know-How
