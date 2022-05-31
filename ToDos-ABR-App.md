@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* rename action to actionLabel
 * implement validation
   * implement all tests of CreateActionViewModelTest
   * add error message property
