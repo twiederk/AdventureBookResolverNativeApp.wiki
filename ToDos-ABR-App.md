@@ -10,12 +10,18 @@
 
 
 # To-Dos
-* create Mockup
-* implement compose test
-* implement CreateActionScreen using preview
-* implement CreateActionScreenViewModelTest
-* implement CreateActionScreenViewModel
+* implement validation
+```
+    private fun isDataValidToCreateAction(actionLabel: String, actionId: String) =
+        actionLabel.isNotEmpty() && actionId.isNotEmpty() && actionId.toInt() != game.book.getEntryId()
 
+    private fun getErrorMessage(actionLabel: String, actionId: String): String {
+        if (actionLabel.isEmpty()) return "Can't create action: Label is missing"
+        if (actionId.isEmpty()) return "Can't create action: Id is missing"
+        if (actionId.toInt() == game.book.getEntryId()) return "Can't create action: Id is same as current node"
+        return ""
+    }
+```
 
 
 # Know-How
