@@ -2,9 +2,9 @@
 * number of @Suppress: 3
 * all code changes committed
 * all unit and instrumentation tests are green
-  * unit tests: 184 / 184
-  * coverage: Class: 29% | Method: 52% | Line: 27% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
-  * instrumented tests: 45 / 45
+  * unit tests: 181 / 181
+  * coverage: Class: 26% | Method: 51% | Line: 25% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
+  * instrumented tests: 46 / 46
 * squashed to one commit
 * merged into master branch!!!
 * released version from master branch (remove -SNAPSHOT in build.gradle (app))
