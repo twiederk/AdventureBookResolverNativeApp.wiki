@@ -1,3 +1,7 @@
+# Version 4.27.0 (02.06.2022)
+* Replaced AddActionDialog with CreateActionScreen composable
+
+
 # Version 4.26.0 (29.05.2022)
 * Added roll die buttons 
 * Removed command drop down
