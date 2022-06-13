@@ -16,3 +16,4 @@
 
 
 # Ideas
+* MainAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
