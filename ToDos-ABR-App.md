@@ -9,7 +9,10 @@
 
 
 # To-Dos
-
+* replace load
+* replace restart
+* replace zoom
+* replace export graph to PNG
 
 
 # Know-How
