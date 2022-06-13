@@ -1,5 +1,6 @@
 # Requirements
 ## Business
+* replace view app bar with compose app bar
 
 
 
