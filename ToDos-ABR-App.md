@@ -28,3 +28,4 @@
 * create package for each screen
 * delete package of fragments
 * MainAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
+* Move all private methods of MainActivity to ViewModel
