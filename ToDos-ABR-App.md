@@ -1,18 +1,18 @@
 # Requirements
 ## Business
-* replace view app bar with compose app bar
 
 
 
 ## Technical
+* [DONE] replace view app bar with compose app bar
+* replace view fab with compose fab
+* replace GraphFragment and GraphPanel with GraphScreen
+** remove ViewPager
 
 
 
 # To-Dos
-* replace load
-* replace restart
-* replace zoom
-* replace export graph to PNG
+
 
 
 # Know-How
