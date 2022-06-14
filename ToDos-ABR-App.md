@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* add GraphView to GraphScreen
-* fix zoom
 * fix add action fab
 * fix create
 * remove main_activity, 
