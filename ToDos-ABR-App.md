@@ -7,7 +7,7 @@
 * [DONE] replace view app bar with compose app bar
 * replace view fab with compose fab
 * replace GraphFragment and GraphPanel with GraphScreen
-** remove ViewPager
+  * remove ViewPager
 
 
 
