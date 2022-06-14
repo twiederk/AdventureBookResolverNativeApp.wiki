@@ -5,18 +5,18 @@
 
 ## Technical
 * [DONE] replace view app bar with compose app bar
-* replace view fab with compose fab
-* replace GraphFragment and GraphPanel with GraphScreen
-  * remove ViewPager
+* [DONE] replace view fab with compose fab
+* [DONE] replace GraphFragment and GraphPanel with GraphScreen
+  * [DONE] remove ViewPager
+* use compose navigation
 
 
 
 # To-Dos
 * fix add action fab
 * fix create
-* remove main_activity, 
-* remove GraphPanel, panel_graph
-* remove GraphFragment, fragment_graph
+* fix export to PNG
+
 
 
 # Know-How
