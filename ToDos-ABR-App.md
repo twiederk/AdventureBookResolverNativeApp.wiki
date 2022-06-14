@@ -14,8 +14,6 @@
 
 # To-Dos
 * fix create
-  * Create package for CreateBookScreen
-    * Move classes to new package
   * add compose navigation to CreateBookScreen
 * fix add action fab
 * fix export to PNG
