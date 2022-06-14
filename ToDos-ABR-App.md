@@ -12,7 +12,13 @@
 
 
 # To-Dos
-
+* add GraphView to GraphScreen
+* fix zoom
+* fix add action fab
+* fix create
+* remove main_activity, 
+* remove GraphPanel, panel_graph
+* remove GraphFragment, fragment_graph
 
 
 # Know-How
