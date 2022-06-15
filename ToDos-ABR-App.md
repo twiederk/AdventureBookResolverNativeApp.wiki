@@ -13,7 +13,7 @@
 
 
 # To-Dos
-* fix call of EntryScreen
+
 
 
 # Know-How
