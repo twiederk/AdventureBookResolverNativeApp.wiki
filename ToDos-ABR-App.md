@@ -13,6 +13,8 @@
 
 
 # To-Dos
+* DoD
+* Release
 
 
 
