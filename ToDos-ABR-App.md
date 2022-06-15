@@ -8,7 +8,7 @@
 * [DONE] replace view fab with compose fab
 * [DONE] replace GraphFragment and GraphPanel with GraphScreen
   * [DONE] remove ViewPager
-* use compose navigation
+* [DONE] use compose navigation
 
 
 
