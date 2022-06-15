@@ -13,11 +13,7 @@
 
 
 # To-Dos
-* fix create
-  * add compose navigation to CreateBookScreen
-* fix add action fab
-* fix export to PNG
-
+* fix call of EntryScreen
 
 
 # Know-How
@@ -26,7 +22,8 @@
 
 # Ideas
 * rename GenericCommand to Solution
-* create package for each screen
+* move all screens to screen package
 * delete package of fragments
 * MainAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
-* Move all private methods of MainActivity to ViewModel
+* move all private methods of MainActivity to ViewModel
+* fix export to PNG
