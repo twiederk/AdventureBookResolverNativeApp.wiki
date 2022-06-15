@@ -27,4 +27,5 @@
 * MainAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
 * move all private methods of MainActivity to ViewModel
 * fix export to PNG
-* Bug: GraphView doesn't refresh after Restart
+* Bug: GraphView doesn't update after Restart
+* Bug: GraphAppBar doesn't update title after Load
