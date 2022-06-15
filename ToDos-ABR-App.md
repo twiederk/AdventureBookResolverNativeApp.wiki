@@ -29,3 +29,4 @@
 * fix export to PNG
 * Bug: GraphView doesn't update after Restart
 * Bug: GraphAppBar doesn't update title after Load
+* replace view GraphView with composable
