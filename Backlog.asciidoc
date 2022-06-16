@@ -67,7 +67,6 @@
 
 
 = SolutionScreen
-* replace every name containg Generic with Solution
 * open EntryScreen by touching BookEntry in BookEntryList
 * display SolutionProgressBar in red if no solution is found, in green if solution is found
 * render an image of the calculated solution and display it
