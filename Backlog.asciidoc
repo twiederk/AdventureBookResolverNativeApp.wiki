@@ -74,8 +74,6 @@
 
 
 = SolutionScreen
-* use Scaffold to use back navigation in app bar
-* open EntryScreen by touching BookEntry in BookEntryList
 * display SolutionProgressBar in red if no solution is found, in green if solution is found
 * render an image of the calculated solution and display it
 
