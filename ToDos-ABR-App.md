@@ -6,6 +6,7 @@
 
 
 ## Technical
+* update dependencies
 * replace every name containg Generic with Solution
 * add Scaffold to SolutionScreen to use back navigation in app bar
 * move all screens to screen package
