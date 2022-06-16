@@ -9,20 +9,9 @@
 * Bug: GraphView doesn't update after Restart
 * Bug: GraphAppBar doesn't update title after Load
 * replace view GraphView with composable
-* Create toolbar
-* Add Old Graph view to Composable
-* Replace GraphViewFragment with composable 
-* create package for every screen
-* drop FragmentViewPager
 * drop PlayerFragment
 * drop InventoryFragment
-* create GraphScreen => drop GraphFragment
 * create SolutionScreen => drop GenericCommandFragment
-* use compose-navigation
-* replace fragments with composables (screens)
-* replace panels with composable
-* use tabs as headings for fragments (tabbed activity)
-* replace panel.update with observation of viewModel (LiveData or State)
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
@@ -46,26 +35,9 @@
 ** request permissions only where it is needed
 ** rename load/save to export/import and keep them in Generic command panel
 * create instrumented test for restart from option menu
-* extract option menu handling to separate class
-* remove MainActivity onCreateOptionsMenu and onOptionsItemSelected
 * implement test for MainActivity.onStart()
-* creating a book from the main menu must allow to name the book
 
-= GraphFragment
-
-== AddActionDialog
-* use compose instead of view system
-
-
-== EntryScreen
-* add run command to BookEntryScreen
-* display entry id
-* add shadow to EntryIdView
-* allow to add actions to entry
-* Bug: Entry title isn't selected the first time when Entry Screen is called
-
-
-== GraphPanel
+= GraphScreen
 * render shadow behind edges
 * refactor GraphCanvas. Break loop to render shadow of entries and edges first.
 * bug: when zoom is changed the view centers on the wrong position
@@ -78,7 +50,7 @@
 * display title and label only for current entry and next entries
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
 * move to new entry can open entry panel immediately => title of action could be title of new entry
-* frustum culling
+* add frustum culling
 * reduce number of arguments of GraphEntry and GraphEdge constructor
 * drag'n'drop entries on image, in including edges
 
@@ -97,24 +69,16 @@
       left = (position * index) - (WIDTH / 2)
 ....
 
-= PlayerFragment
 
-== AttributesPanel
-* bug: text provision is broken in two lines
-
-== GoldPanel
-
-== ProvisionsPanel
-* display message if provision is eaten
-** `fun View.showSnackbar(message : String) { Snackbar.make(this,message,Snackbar.LENGTH_SHORT).show() }`
-** `fun Context.showToast(msg: String,length : Int) { Toast.makeText(this, msg, Toast.LENGTH_SHORT).show() }`
-
-== InventoryPanel
-* swiping between the tabs could accidentically delete an item from the inventory recycler view
+== EntryScreen
+* add run command to BookEntryScreen
+* add shadow to EntryIdView
+* allow to add actions to entry
+* Bug: Entry title isn't selected the first time when Entry Screen is called
 
 
 = SolutionScreen
-* Replace every name containg Generic with Solution
+* replace every name containg Generic with Solution
 * open EntryScreen by touching BookEntry in BookEntryList
 * display SolutionProgressBar in red if no solution is found, in green if solution is found
 * render an image of the calculated solution and display it
@@ -127,8 +91,6 @@
 
 == MVP
 * option to give feedback
-* replace GenericCommandPanel with GUI (Create, Run, Search, Roll die)
-* display of graph
 * in-app payment
 ** remove advertisement (non-consumable)
 ** empty book (consumable)
