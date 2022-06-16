@@ -7,10 +7,9 @@
 
 ## Technical
 * [DONE] update dependencies
-* replace every name containg Generic with Solution
+* [DONE] replace every name containg Generic with Solution
 * add Scaffold to SolutionScreen to use back navigation in app bar
 * move all screens to screen package
-* drop GenericCommandFragment
 * drop PlayerFragment
 * drop InventoryFragment
 * delete packages of fragments
@@ -19,7 +18,6 @@
 
 
 # To-Dos
-* replace every name containg Generic with Solution
 * add SolutionScreen to ActionsDropDown to navigate to it
 * add Scaffold to SolutionScreen to use back navigation in app bar
 
