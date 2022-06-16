@@ -12,6 +12,7 @@
 
 
 = GraphScreen
+* replace ActionsDropDown with main menu (drawer?)
 * move all private methods of MainActivity to ViewModel
 * fix export to PNG
 * Bug: GraphView doesn't update after Restart
@@ -43,13 +44,13 @@
 ** request permissions only where it is needed
 ** rename load/save to export/import and keep them in Generic command panel
 
-=== TraversalBookRenderer
+== TraversalBookRenderer
 * what about leaves to the right of the graph
 * render current path in TraversalBookRenderer
 * create test for TraveralBookRenderer with two smaller children above larger parent
 * create test for TraveralBookRenderer with smaller children of another smaller child above larger parent
 
-=== DepthBookRenderer
+== DepthBookRenderer
 * sort entries with same depth by being part of path and then by visited/unvisited
 * center entries of each depth level
 ....
@@ -59,7 +60,8 @@
 ....
 
 
-== EntryScreen
+= EntryScreen
+* use Scaffold to use back navigation in app bar
 * add run command to BookEntryScreen
 * add shadow to EntryIdView
 * allow to add actions to entry
@@ -67,9 +69,20 @@
 
 
 = SolutionScreen
+* use Scaffold to use back navigation in app bar
 * open EntryScreen by touching BookEntry in BookEntryList
 * display SolutionProgressBar in red if no solution is found, in green if solution is found
 * render an image of the calculated solution and display it
+
+
+= CreateBookScreen
+* change position of create and cancel button
+* use Scaffold to use back navigation in app bar
+
+
+= CreateActionScreen
+* use Scaffold to use back navigation in app bar
+
 
 
 = Sales
