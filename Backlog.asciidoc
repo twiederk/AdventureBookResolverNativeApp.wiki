@@ -1,17 +1,5 @@
 = Architecture
 
-* rename GenericCommand to Solution
-* move all screens to screen package
-* delete package of fragments
-* MainAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
-* move all private methods of MainActivity to ViewModel
-* fix export to PNG
-* Bug: GraphView doesn't update after Restart
-* Bug: GraphAppBar doesn't update title after Load
-* replace view GraphView with composable
-* drop PlayerFragment
-* drop InventoryFragment
-* create SolutionScreen => drop GenericCommandFragment
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
@@ -20,24 +8,20 @@
 * allow to select different BookRenderer implementations
 * replace Action with LabeledEdge (access protected source and dest)
 * allow roll die everywhere in the app
-* check layout of Titan Companion app
 * Game is Repository
 
 
-= Main Activity
+= GraphScreen
+* move all private methods of MainActivity to ViewModel
+* fix export to PNG
+* Bug: GraphView doesn't update after Restart
+* Bug: GraphAppBar doesn't update title after Load
+* replace view GraphView with composable
 * export of graph should reduce zoom automatically until it is small enough to export the graph
 * export of graph should display file name of exported graph
 * export of graph should run in separate thread/coroutine
 * load and save games only to internal files
-* save game by quitting the app and load game by starting/resuming the app
-** check rights to access filesystem only by loading or saving a file
-* add export and import functionality
-** request permissions only where it is needed
-** rename load/save to export/import and keep them in Generic command panel
-* create instrumented test for restart from option menu
-* implement test for MainActivity.onStart()
-
-= GraphScreen
+* MainAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
 * render shadow behind edges
 * refactor GraphCanvas. Break loop to render shadow of entries and edges first.
 * bug: when zoom is changed the view centers on the wrong position
@@ -53,6 +37,11 @@
 * add frustum culling
 * reduce number of arguments of GraphEntry and GraphEdge constructor
 * drag'n'drop entries on image, in including edges
+* save game by quitting the app and load game by starting/resuming the app
+** check rights to access filesystem only by loading or saving a file
+* add export and import functionality
+** request permissions only where it is needed
+** rename load/save to export/import and keep them in Generic command panel
 
 === TraversalBookRenderer
 * what about leaves to the right of the graph
