@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* add SolutionScreen to ActionsDropDown to navigate to it
+* [DONE] add SolutionScreen to ActionsDropDown to navigate to it
 * open EntryScreen by touching BookEntry in BookEntryList
 
 
