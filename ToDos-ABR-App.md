@@ -18,7 +18,7 @@
 
 
 # To-Dos
-* add SolutionScreen to ActionsDropDown to navigate to it
+* fix SolutionScreen to display results
 * add Scaffold to SolutionScreen to use back navigation in app bar
 
 
