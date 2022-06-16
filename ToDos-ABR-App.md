@@ -11,6 +11,7 @@
 * drop PlayerFragment
 * drop InventoryFragment
 * delete package of fragments
+* watch videos about drawer navigation with compose
 
 
 
