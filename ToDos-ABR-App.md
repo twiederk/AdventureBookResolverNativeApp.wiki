@@ -18,7 +18,6 @@
 
 
 # To-Dos
-* fix SolutionScreen to display results
 * add Scaffold to SolutionScreen to use back navigation in app bar
 
 
