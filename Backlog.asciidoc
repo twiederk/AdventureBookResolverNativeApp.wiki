@@ -14,43 +14,48 @@
 = GraphScreen
 * replace ActionsDropDown with main menu (drawer?)
 * move all private methods of MainActivity to ViewModel
+* GraphAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
 * fix export to PNG
-* Bug: GraphView doesn't update after Restart
-* Bug: GraphAppBar doesn't update title after Load
-* replace view GraphView with composable
+* move to new entry can open entry panel immediately => title of action could be title of new entry
 * export of graph should reduce zoom automatically until it is small enough to export the graph
 * export of graph should display file name of exported graph
 * export of graph should run in separate thread/coroutine
-* load and save games only to internal files
-* MainAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
-* render shadow behind edges
-* refactor GraphCanvas. Break loop to render shadow of entries and edges first.
-* bug: when zoom is changed the view centers on the wrong position
-* bug: label of edges overlap entries in graph
 * current selected zoom level should be high lighted in some way
 * display slider to select zoom level
-* implement BookRenderer which puts current path in direct line
+* load and save games only to internal files
+* add export and import functionality
+** request permissions only where it is needed
+** rename load/save to export/import and keep them in Generic command panel
+* save game by quitting the app and load game by starting/resuming the app
+** check rights to access filesystem only by loading or saving a file
+* Bug: when zoom is changed the view centers on the wrong position
+* Bug: label of edges overlap entries in graph
+* Bug: GraphView doesn't update after Restart
+* Bug: GraphAppBar doesn't update title after Load
+
+
+== GraphView
 * animate move to graph entry (animate x and y coordinate, if also scale is animated the move would look like a jump)
 * display entry title in two lines to require less space for each GraphEntry
 * display title and label only for current entry and next entries
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
-* move to new entry can open entry panel immediately => title of action could be title of new entry
+* implement BookRenderer which puts current path in direct line
+* render shadow behind edges
+* refactor GraphCanvas. Break loop to render shadow of entries and edges first.
+* replace view GraphView with composable
 * add frustum culling
 * reduce number of arguments of GraphEntry and GraphEdge constructor
 * drag'n'drop entries on image, in including edges
-* save game by quitting the app and load game by starting/resuming the app
-** check rights to access filesystem only by loading or saving a file
-* add export and import functionality
-** request permissions only where it is needed
-** rename load/save to export/import and keep them in Generic command panel
 
-== TraversalBookRenderer
+
+=== TraversalBookRenderer
 * what about leaves to the right of the graph
 * render current path in TraversalBookRenderer
 * create test for TraveralBookRenderer with two smaller children above larger parent
 * create test for TraveralBookRenderer with smaller children of another smaller child above larger parent
 
-== DepthBookRenderer
+
+=== DepthBookRenderer
 * sort entries with same depth by being part of path and then by visited/unvisited
 * center entries of each depth level
 ....
@@ -84,11 +89,11 @@
 * use Scaffold to use back navigation in app bar
 
 
-
 = Sales
 * create professional icon
 * create store entry (add images, add description)
 * create manual
+
 
 == MVP
 * option to give feedback
