@@ -1,3 +1,7 @@
+# Version 5.0.0 (16.06.2022)
+* Use Jetpack Compose instead of view system
+
+
 # Version 4.27.0 (02.06.2022)
 * Replaced AddActionDialog with CreateActionScreen composable
 
