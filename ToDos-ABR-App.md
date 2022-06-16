@@ -18,6 +18,7 @@
 
 
 # To-Dos
+* DoR
 * create solutionscreen package
 * move all classes belonging to SolutionScreen to solutionscreen package
 * replace every name containg Generic with Solution
