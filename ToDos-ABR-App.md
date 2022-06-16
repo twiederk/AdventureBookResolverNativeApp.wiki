@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* add GraphScreen and SolutionScreen to Toolbar to allow to navigate between the two screens
+* add SolutionScreen to ActionsDropDown to navigate to it
 
 
 
