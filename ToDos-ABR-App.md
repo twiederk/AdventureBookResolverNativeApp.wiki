@@ -19,8 +19,6 @@
 
 
 # To-Dos
-* create solutionscreen package
-* move all classes belonging to SolutionScreen to solutionscreen package
 * replace every name containg Generic with Solution
 * add SolutionScreen to ActionsDropDown to navigate to it
 * add Scaffold to SolutionScreen to use back navigation in app bar
