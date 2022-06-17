@@ -8,11 +8,11 @@
 ## Technical
 * [DONE] update dependencies
 * [DONE] replace every name containg Generic with Solution
-* add Scaffold to SolutionScreen to use back navigation in app bar
-* move all screens to screen package
+* [DONE] add Scaffold to SolutionScreen to use back navigation in app bar
 * drop PlayerFragment
 * drop InventoryFragment
 * delete packages of fragments
+* move all screens to screen package
 * watch videos about drawer navigation with compose
 
 
