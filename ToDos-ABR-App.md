@@ -9,16 +9,10 @@
 * [DONE] update dependencies
 * [DONE] replace every name containg Generic with Solution
 * [DONE] add Scaffold to SolutionScreen to use back navigation in app bar
-* drop PlayerFragment
-* drop InventoryFragment
-* delete packages of fragments
-* move all screens to screen package
-* watch videos about drawer navigation with compose
 
 
 
 # To-Dos
-* add Scaffold to SolutionScreen to use back navigation in app bar
 
 
 
@@ -27,3 +21,9 @@
 * [Bottom Navigation with Jetpack Compose](https://www.youtube.com/watch?v=gg-KBGH9T8s&list=WL&index=14&t=9s)
 
 # Ideas
+* add drawer to GraphScreen to hold commands: create, load, restart, render
+* add bottom navigation for Graph, Solution, Inventory, BookScreen
+* drop PlayerFragment
+* drop InventoryFragment
+* delete packages of fragments
+* move all screens to screen package
