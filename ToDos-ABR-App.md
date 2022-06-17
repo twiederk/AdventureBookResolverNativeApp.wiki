@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] add SolutionScreen to ActionsDropDown to navigate to it
-* open EntryScreen by touching BookEntry in BookEntryList
+* [DONE] open EntryScreen by touching BookEntry in BookEntryList
 
 
 
@@ -13,6 +13,8 @@
 
 
 # To-Dos
+* DoD
+* Release
 
 
 
