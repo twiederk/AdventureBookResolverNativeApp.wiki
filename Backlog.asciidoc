@@ -9,7 +9,6 @@
 * ViewModels get Game as constructor argument
 * Game is Repository
 * Prozess of Instrumented Test doesn't end after test execution
-* add bottom navigation for Graph, Solution, Inventory, BookScreen
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
@@ -85,8 +84,6 @@
 * render an image of the calculated solution and display it
 
 
-= CreateActionScreen
-* use Scaffold to use back navigation in app bar
 
 
 = Sales
