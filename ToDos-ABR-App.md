@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] add Scaffold to CreateBookScreen for back navigation
-* add drawer to GraphScreen to hold commands: create, load, restart, render
+* [DONE] add drawer to GraphScreen to hold commands: create, load, restart, render
 
 
 
@@ -10,7 +10,7 @@
 
 
 # To-Dos
-* add background color to DrawerHeader
+
 
 
 
