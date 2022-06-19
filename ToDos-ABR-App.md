@@ -1,15 +1,18 @@
 # Requirements
 ## Business
-* add drawer to GraphScreen to hold commands: create, load, restart, render => remove ActionsDropDown
 * [DONE] add Scaffold to CreateBookScreen for back navigation
+* add drawer to GraphScreen to hold commands: create, load, restart, render
 
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 
 
 # To-Dos
+* close drawer after selecting an menu item
+* add background color to DrawerHeader
+* change label of Drawer Header
 
 
 
