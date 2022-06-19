@@ -18,12 +18,4 @@
 * [Bottom Navigation with Jetpack Compose](https://www.youtube.com/watch?v=gg-KBGH9T8s&list=WL&index=14&t=9s)
 
 # Ideas
-* add drawer to GraphScreen to hold commands: create, load, restart, render
-* add bottom navigation for Graph, Solution, Inventory, BookScreen
-* drop PlayerFragment
-* drop InventoryFragment
-* delete packages of fragments
-* move all screens to screen package
-* Screens get ViewModels as arguments
-* ViewModels get Game as constructor argument
-* Prozess of Instrumented Test doesn't end after test execution
+
