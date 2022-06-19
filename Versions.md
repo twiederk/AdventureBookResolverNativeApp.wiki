@@ -1,3 +1,8 @@
+# Version 5.1.0 (19.06.2022)
+* Added Solution to ActionsDropDow to navigate to SolutionScreen 
+* Added touch event to BookEntryList to navigate to EntryScreen
+
+
 # Version 5.0.0 (16.06.2022)
 * Use Jetpack Compose instead of view system
 
