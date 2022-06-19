@@ -1,5 +1,15 @@
+
 = Architecture
 
+* drop PlayerFragment
+* drop InventoryFragment
+* delete packages of fragments
+* move all screens to screen package
+* Screens get ViewModels as arguments
+* ViewModels get Game as constructor argument
+* Game is Repository
+* Prozess of Instrumented Test doesn't end after test execution
+* add bottom navigation for Graph, Solution, Inventory, BookScreen
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
@@ -8,11 +18,10 @@
 * allow to select different BookRenderer implementations
 * replace Action with LabeledEdge (access protected source and dest)
 * allow roll die everywhere in the app
-* Game is Repository
 
 
 = GraphScreen
-* replace ActionsDropDown with main menu (drawer?)
+* add drawer to GraphScreen to hold commands: create, load, restart, render => remove ActionsDropDown
 * move all private methods of MainActivity to ViewModel
 * GraphAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
 * fix export to PNG
