@@ -1,14 +1,9 @@
 # Requirements
 ## Business
-* [DONE] add SolutionScreen to ActionsDropDown to navigate to it
-* [DONE] open EntryScreen by touching BookEntry in BookEntryList
 
 
 
 ## Technical
-* [DONE] update dependencies
-* [DONE] replace every name containg Generic with Solution
-* [DONE] add Scaffold to SolutionScreen to use back navigation in app bar
 
 
 
