@@ -29,3 +29,5 @@
 * drop InventoryFragment
 * delete packages of fragments
 * move all screens to screen package
+* Screens get ViewModels as arguments
+* ViewModels get Game as constructor argument
