@@ -10,9 +10,7 @@
 
 
 # To-Dos
-* close drawer after selecting an menu item
 * add background color to DrawerHeader
-* change label of Drawer Header
 
 
 
