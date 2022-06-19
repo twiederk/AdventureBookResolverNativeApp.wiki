@@ -21,7 +21,6 @@
 
 
 = GraphScreen
-* add drawer to GraphScreen to hold commands: create, load, restart, render => remove ActionsDropDown
 * move all private methods of MainActivity to ViewModel
 * GraphAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
 * fix export to PNG
@@ -75,7 +74,6 @@
 
 
 = EntryScreen
-* use Scaffold to use back navigation in app bar
 * add run command to BookEntryScreen
 * add shadow to EntryIdView
 * allow to add actions to entry
@@ -85,11 +83,6 @@
 = SolutionScreen
 * display SolutionProgressBar in red if no solution is found, in green if solution is found
 * render an image of the calculated solution and display it
-
-
-= CreateBookScreen
-* change position of create and cancel button
-* use Scaffold to use back navigation in app bar
 
 
 = CreateActionScreen
