@@ -31,3 +31,4 @@
 * move all screens to screen package
 * Screens get ViewModels as arguments
 * ViewModels get Game as constructor argument
+* Prozess of Instrumented Test doesn't end after test execution
