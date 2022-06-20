@@ -1,3 +1,8 @@
+# Version 5.2.0 (20.06.2022)
+* Added drawer to GraphScreen
+* Added bottom navigation
+
+
 # Version 5.1.0 (19.06.2022)
 * Added Solution to ActionsDropDow to navigate to SolutionScreen 
 * Added touch event to BookEntryList to navigate to EntryScreen
