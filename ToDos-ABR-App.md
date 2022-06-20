@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* DoR
 * create mockup of InventoryScreen
 * implement InventroyScreen
   * create ComposeTest
