@@ -1,6 +1,7 @@
 
 = Architecture
 
+* improve coverage (different analyse profiles, jacoco and instrumented tests)
 * drop PlayerFragment
 * delete packages of fragments
 * move all screens to screen package
