@@ -9,8 +9,7 @@
 
 
 # To-Dos
-* DoD
-* Release
+* DoR
 
 
 
