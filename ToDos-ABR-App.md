@@ -12,6 +12,10 @@
 
 # To-Dos
 * create mockup of InventoryScreen
+  * list of items
+  * delete icon per item
+  * row to add item
+  * text area to add note to book
 * implement InventroyScreen
   * create ComposeTest
   * create Composable
