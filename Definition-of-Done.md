@@ -3,7 +3,7 @@
 * all code changes committed
 * all unit and instrumentation tests are green
   * unit tests: 174 / 174
-  * coverage: Class: 18% | Method: 44% | Line: 21% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
+  * coverage: Class: 17% | Method: 41% | Line: 21% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
   * instrumented tests: 47 / 47
 * squashed to one commit
 * merged into master branch!!!
