@@ -5,7 +5,7 @@
 * drop InventoryFragment
 * delete packages of fragments
 * move all screens to screen package
-* Screens get ViewModels as arguments
+* Screens get ViewModels and navController as arguments
 * ViewModels get Game as constructor argument
 * Game is Repository
 * Prozess of Instrumented Test doesn't end after test execution
