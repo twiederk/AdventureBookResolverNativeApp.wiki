@@ -11,19 +11,12 @@
 
 
 # To-Dos
+* fix InventoryScreenViewModelTest 
 * create mockup of InventoryScreen
   * list of items
   * delete icon per item
   * row to add item
-  * text area to add note to book
 * implement InventroyScreen
-  * create ComposeTest
-  * create Composable
-    * arguments ViewModel, navController
-  * create Preview
-  * create ViewModelTest
-  * create ViewModel
-    * constructor argument Game
 * rename EntryIdView to BookEntryId
 * add add shadow to BookEntryIdView
 
