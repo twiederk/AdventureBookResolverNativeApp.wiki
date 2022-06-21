@@ -11,6 +11,7 @@
 
 
 # To-Dos
+* add test for game.getInventoryItems
 * fix InventoryScreenViewModelTest 
 * create mockup of InventoryScreen
   * list of items
