@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* add list of items to InventoryScreen
 * add onItemDelete to IventoryScreenViewModel
 * add delete icon to each InventoryItemCard
 * rename EntryIdView to BookEntryId
