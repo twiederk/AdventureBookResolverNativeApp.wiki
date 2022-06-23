@@ -11,10 +11,12 @@
 
 
 # To-Dos
-* add onItemDelete to IventoryScreenViewModel
-* add delete icon to each InventoryItemCard
+* clear item name after pressing Add in InventoryScreen
+* clear action label and action id after creating an action in CreateActionScreen
 * rename EntryIdView to BookEntryId
 * add add shadow to BookEntryIdView
+* DoD
+* Release
 
 
 
