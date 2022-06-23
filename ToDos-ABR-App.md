@@ -11,11 +11,9 @@
 
 
 # To-Dos
-* create mockup of InventoryScreen
-  * list of items
-  * delete icon per item
-  * row to add item
-* implement InventroyScreen
+* add list of items to InventoryScreen
+* add onItemDelete to IventoryScreenViewModel
+* add delete icon to each InventoryItemCard
 * rename EntryIdView to BookEntryId
 * add add shadow to BookEntryIdView
 
