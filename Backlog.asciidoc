@@ -3,6 +3,7 @@
 
 * improve coverage (different analyse profiles, jacoco and instrumented tests)
 * drop PlayerFragment
+* drop InventoryFragment
 * delete packages of fragments
 * move all screens to screen package
 * Screens get ViewModels and navController as arguments
