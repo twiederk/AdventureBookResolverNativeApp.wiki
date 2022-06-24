@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] add InventoryScreen => drop InventoryFragment
-* add shadow to EntryIdView
+* [DONE] add shadow to EntryIdView
 
 
 
@@ -11,8 +11,6 @@
 
 
 # To-Dos
-* rename EntryIdView to BookEntryId
-* add add shadow to BookEntryIdView
 * DoD
 * Release
 
