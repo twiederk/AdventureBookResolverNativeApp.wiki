@@ -11,7 +11,7 @@
 
 
 # To-Dos
-* clear action label and action id after creating an action in CreateActionScreen
+* InventoryScrenn is missing bottom navigation
 * rename EntryIdView to BookEntryId
 * add add shadow to BookEntryIdView
 * DoD
