@@ -1,3 +1,8 @@
+# Version 5.3.0 (24.06.2022)
+* Added InventoryScreen
+* Added shadow to BookEntryId
+
+
 # Version 5.2.0 (20.06.2022)
 * Added drawer to GraphScreen
 * Added bottom navigation
