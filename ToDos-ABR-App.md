@@ -8,7 +8,7 @@
   * Cursor should be in label Text field
   * [DONE] Bug: label, error message and id isn't cleaned if left by back navigation
   * [DONE] Bug: error message is never cleaned
-* Bug: inventory is empty after load
+* [DONE] Bug: inventory is empty after load
 
 
 
