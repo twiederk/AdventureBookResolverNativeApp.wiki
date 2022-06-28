@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * EntryScreen
-  * add run command to 
+  * [DONE] add run command to 
   * add ImeAction DONE for note
   * Bug: Entry title isn't selected the first time when Entry Screen is called
 * CreateActionScreen
