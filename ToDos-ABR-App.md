@@ -2,7 +2,7 @@
 ## Business
 * EntryScreen
   * [DONE] add run command to 
-  * add ImeAction DONE for note
+  * [DONE] add ImeAction DONE for note
   * Bug: Entry title isn't selected the first time when Entry Screen is called
 * CreateActionScreen
   * Cursor should be in label Text field
