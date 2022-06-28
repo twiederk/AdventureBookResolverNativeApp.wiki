@@ -13,6 +13,7 @@
 
 
 ## Technical
+* [DONE] update dependencies
 * drop InventoryFragment
 
 
