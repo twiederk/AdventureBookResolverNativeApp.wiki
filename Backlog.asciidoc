@@ -1,9 +1,7 @@
-
 = Architecture
 
 * improve coverage (different analyse profiles, jacoco and instrumented tests)
 * drop PlayerFragment
-* drop InventoryFragment
 * delete packages of fragments
 * move all screens to screen package
 * Screens get ViewModels and navController as arguments
@@ -74,9 +72,7 @@
 
 
 = EntryScreen
-* add run command to BookEntryScreen
 * allow to add actions to entry
-* Bug: Entry title isn't selected the first time when Entry Screen is called
 
 
 = SolutionScreen
