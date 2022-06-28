@@ -15,7 +15,7 @@
 ## Technical
 * [DONE] update dependencies
 * [DONE] drop InventoryFragment
-* drop PlayerFragment
+* [DONE] drop AttributesAndBookFragment
 
 
 
