@@ -2,8 +2,8 @@
 * number of @Suppress: 2
 * all code changes committed
 * all unit and instrumentation tests are green
-  * unit tests: 181 / 181
-  * coverage: Class: 16% | Method: 40% | Line: 19% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
+  * unit tests: 149 / 149
+  * coverage: Class: 9% | Method: 32% | Line: 15% (coverage com.d20charactersheet.adventurebookresolver.nativeapp)
   * instrumented tests: 50 / 50
 * squashed to one commit
 * merged into master branch!!!
