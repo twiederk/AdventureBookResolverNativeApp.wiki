@@ -1,13 +1,26 @@
 # Requirements
 ## Business
+* EntryScreen
+  * add run command to 
+  * add ImeAction DONE for note
+  * Bug: Entry title isn't selected the first time when Entry Screen is called
+* CreateActionScreen
+  * Cursor should be in label Text field
+  * Bug: label, error message and id isn't cleaned if left by back navigation
+  * Bug: error message is never cleaned
+* Bug: inventory is empty after load
 
 
 
 ## Technical
+* drop InventoryFragment
 
 
 
 # To-Dos
+* DoR
+* drop InventoryFragment
+* Bug: inventory is empty after load
 
 
 
@@ -16,11 +29,5 @@
 
 
 # Ideas
-* EntryScreen Title should be selected
-* EntryScreen ImeAction DONE for note
-* CreateActionScreen: Cursor should bei in label Text field
-* Bug: CreateActionScreen label and id isn't cleaned if left by back navigation
-* Bug: inventory is empty after load
-* Bug: CreateActionScreen error message isn't cleaned
 
 
