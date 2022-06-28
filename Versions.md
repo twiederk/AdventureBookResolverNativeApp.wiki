@@ -1,3 +1,8 @@
+# Version 5.4.0 (28.05.2022)
+* Added run command to EntryScreen
+* Dropped AttributesAndBookFragment and InventoryFragment
+
+
 # Version 5.3.0 (24.06.2022)
 * Added InventoryScreen
 * Added shadow to BookEntryId
