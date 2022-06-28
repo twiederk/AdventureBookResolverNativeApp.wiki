@@ -6,8 +6,8 @@
   * [DONE] Bug: Entry title isn't selected the first time when Entry Screen is called
 * CreateActionScreen
   * Cursor should be in label Text field
-  * Bug: label, error message and id isn't cleaned if left by back navigation
-  * Bug: error message is never cleaned
+  * [DONE] Bug: label, error message and id isn't cleaned if left by back navigation
+  * [DONE] Bug: error message is never cleaned
 * Bug: inventory is empty after load
 
 
