@@ -1,5 +1,5 @@
 * code analyze (scope: Ignore abr files)
-* number of @Suppress: 3
+* number of @Suppress: 2
 * all code changes committed
 * all unit and instrumentation tests are green
   * unit tests: 181 / 181
