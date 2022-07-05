@@ -17,6 +17,8 @@
 
 
 = GraphScreen
+* touch on entry on graph opens EntryScreen
+* undo for last move
 * move all private methods of MainActivity to ViewModel
 * GraphAppBarViewModel and CreateBookScreenViewModel share the title property and should be consolidated in one view model
 * fix export to PNG
