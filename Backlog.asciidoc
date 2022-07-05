@@ -50,6 +50,7 @@
 * add frustum culling
 * reduce number of arguments of GraphEntry and GraphEdge constructor
 * drag'n'drop entries on image, in including edges
+* Bug: red on red is unreadable (WayMark.DEAD_END)
 
 
 === TraversalBookRenderer
