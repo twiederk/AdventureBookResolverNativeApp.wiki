@@ -1,5 +1,6 @@
 = Architecture
 
+* each entry should store things which are required and these requirements should point to the entries where to find them
 * improve coverage (different analyse profiles, jacoco and instrumented tests)
 * move all screens to screen package
 * Screens get ViewModels and navController as arguments
@@ -84,8 +85,11 @@
 
 
 = SolutionScreen
-* display SolutionProgressBar in red if no solution is found, in green if solution is found
 * render an image of the calculated solution and display it
+* display number of reachable entries
+* in result of unvisited entrys allow to open EntryScreen by touching an entry
+* Bug: search result is hidden behind bottom navigation
+* Bug: solution progress bar stays in green after a solution is found it should be red at the start of each solution process
 
 
 
