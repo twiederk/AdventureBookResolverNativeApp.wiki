@@ -9,7 +9,7 @@
 ## Technical
 * [DONE] update dependencies
 * [DONE] ViewModels get Game as constructor argument
-* Screens get ViewModels and navController as arguments
+* [DONE} Screens get ViewModels and navController as arguments
 
 
 
