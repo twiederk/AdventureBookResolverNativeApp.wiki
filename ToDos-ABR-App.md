@@ -24,5 +24,6 @@
 
 
 # Ideas
+* GraphViewModel, TraversalBookRenderer and BookViewModel are code smells
 
 
