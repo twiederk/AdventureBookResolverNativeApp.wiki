@@ -14,7 +14,8 @@
 
 
 # To-Dos
-* DoR
+* update dependencies
+
 
 
 # Know-How
