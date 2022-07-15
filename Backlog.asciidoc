@@ -3,8 +3,6 @@
 * each entry should store things which are required and these requirements should point to the entries where to find them
 * improve coverage (different analyse profiles, jacoco and instrumented tests)
 * move all screens to screen package
-* Screens get ViewModels and navController as arguments
-* ViewModels get Game as constructor argument
 * Game is Repository
 * Prozess of Instrumented Test doesn't end after test execution
 * allow to store more detailed information about entry how they belong to the final path, may be a preparation for weighted edges
@@ -33,8 +31,7 @@
 * add export and import functionality
 ** request permissions only where it is needed
 ** rename load/save to export/import and keep them in Generic command panel
-* save game by quitting the app and load game by starting/resuming the app
-** check rights to access filesystem only by loading or saving a file
+* check rights to access filesystem only by loading or saving a file
 * Bug: when zoom is changed the view centers on the wrong position
 * Bug: label of edges overlap entries in graph
 * Bug: GraphView doesn't update after Restart
@@ -81,17 +78,13 @@
 
 = EntryScreen
 * allow to add actions to entry
-* Bug: list of action isn't cleared/initialied
 
 
 = SolutionScreen
 * render an image of the calculated solution and display it
-* display number of reachable entries
 * in result of unvisited entrys allow to open EntryScreen by touching an entry
 * Bug: search result is hidden behind bottom navigation
 * Bug: solution progress bar stays in green after a solution is found it should be red at the start of each solution process
-
-
 
 
 = Sales
