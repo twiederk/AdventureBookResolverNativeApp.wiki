@@ -14,6 +14,8 @@
 
 
 # To-Dos
+* SolutionScreen: display number of reachable entries
+  * fix compilation errors by adding properties to SolutionScreenViewModel
 * use latest stable version of abr-framework
 
 
