@@ -15,7 +15,10 @@
 
 # To-Dos
 * SolutionScreen: display number of reachable entries
-  * fix compilation errors by adding properties to SolutionScreenViewModel
+  * add methods to Game
+    * game.book.totalNumberOfBookEntries
+    * game.book.getAllBookEntries().size
+  * Add tests to SolutionScreenViewModel
 * use latest stable version of abr-framework
 
 
