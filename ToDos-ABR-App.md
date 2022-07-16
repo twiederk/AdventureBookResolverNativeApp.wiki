@@ -14,7 +14,7 @@
 
 
 # To-Dos
-* use latest stable verson of abr-framework
+* use latest stable version of abr-framework
 
 
 
