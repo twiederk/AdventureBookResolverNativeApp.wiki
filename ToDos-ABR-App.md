@@ -16,6 +16,7 @@
 # To-Dos
 * SolutionScreen: display number of reachable entries
   * Add tests to SolutionScreenViewModel
+* check layout
 * use latest stable version of abr-framework
 
 
