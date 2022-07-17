@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* remove save button, instead save game by every change automatically
 * handle exception in save
 ```
     private fun save() {
