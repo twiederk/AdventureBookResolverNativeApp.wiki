@@ -16,6 +16,21 @@
 # To-Dos
 * remove save button, instead save game by every change automatically
 * handle exception in save
+```
+    private fun save() {
+        try {
+            bookViewModel.onSaveClick()
+            Toast.makeText(this, "Saved: ${game.book.title}", Toast.LENGTH_SHORT)
+                .show()
+        } catch (exception: Exception) {
+            Toast.makeText(
+                this,
+                "Save failed: ${exception.localizedMessage}",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+    }
+```
 * use latest stable version of abr-framework
 
 
