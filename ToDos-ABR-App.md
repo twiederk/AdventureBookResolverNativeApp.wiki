@@ -2,7 +2,7 @@
 ## Business
 * remove save button, instead save game by every change automatically
 * [DONE] EntryScreen: Bug: list of action isn't cleared/initialied
-* SolutionScreen: display number of reachable entries
+* [DONE] SolutionScreen: display number of reachable entries
 
 
 
@@ -14,9 +14,7 @@
 
 
 # To-Dos
-* SolutionScreen: display number of reachable entries
-  * Add tests to SolutionScreenViewModel
-* check layout
+* remove save button, instead save game by every change automatically
 * use latest stable version of abr-framework
 
 
