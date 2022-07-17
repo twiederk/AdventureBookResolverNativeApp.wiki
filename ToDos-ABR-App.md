@@ -15,26 +15,7 @@
 
 # To-Dos
 * remove save button, instead save game by every change automatically
-createBook
-addAction
-move
-setEntryTitle
-setEntryNote
-restart
-addItemToInventory
-delete
-removeItemFromInventory
-runTo
-increaseAttribute
-decreaseAttribute
-increaseGold
-decreaseGold
-increaseProvisions
-decreaseProvisions
-eatProvision
-setWayMark
 * handle exception in save
-* test with new created book
 * use latest stable version of abr-framework
 
 
