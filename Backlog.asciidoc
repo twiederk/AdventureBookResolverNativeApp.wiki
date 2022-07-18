@@ -1,5 +1,6 @@
 = Architecture
 
+* GraphViewModel, TraversalBookRenderer and BookViewModel are code smells
 * each entry should store things which are required and these requirements should point to the entries where to find them
 * improve coverage (different analyse profiles, jacoco and instrumented tests)
 * move all screens to screen package
