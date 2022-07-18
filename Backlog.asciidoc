@@ -10,10 +10,11 @@
 ** enum WayPoint replace WAY_MARK with MUST_HAVE and add NICE_TO_HAVE or MAY_HAVE
 ** enum WayPoint add BAD_END according to DEAD_END* sum up effort for each release
 * getExternalStoragePublicDirectory(String!): File! is deprecated
-* save book to cloud instead of download directory
+* save book to cloud instead of local directory
 * allow to select different BookRenderer implementations
 * replace Action with LabeledEdge (access protected source and dest)
 * allow roll die everywhere in the app
+* request permissions only where it is needed
 
 
 = GraphScreen
@@ -27,12 +28,6 @@
 * export of graph should display file name of exported graph
 * export of graph should run in separate thread/coroutine
 * current selected zoom level should be high lighted in some way
-* display slider to select zoom level
-* load and save games only to internal files
-* add export and import functionality
-** request permissions only where it is needed
-** rename load/save to export/import and keep them in Generic command panel
-* check rights to access filesystem only by loading or saving a file
 * Bug: when zoom is changed the view centers on the wrong position
 * Bug: label of edges overlap entries in graph
 * Bug: GraphView doesn't update after Restart
