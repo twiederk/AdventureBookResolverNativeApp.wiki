@@ -1,3 +1,9 @@
+# Version 5.5.0 (18.07.2022)
+* Added auto-save
+* Added number of reachable entries to solution screen
+* Bug fix: list of action isn't initialized
+
+
 # Version 5.4.0 (28.05.2022)
 * Added run command to EntryScreen
 * Dropped AttributesAndBookFragment and InventoryFragment
