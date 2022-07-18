@@ -14,8 +14,6 @@
 
 
 # To-Dos
-* Release abr-framework
-* use latest stable version of abr-framework
 * DoD
 * Release
 
