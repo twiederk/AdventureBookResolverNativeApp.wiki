@@ -14,7 +14,7 @@
 * allow to select different BookRenderer implementations
 * replace Action with LabeledEdge (access protected source and dest)
 * allow roll die everywhere in the app
-* request permissions only where it is needed
+* request permissions only where it is needed (export of book)
 
 
 = GraphScreen
