@@ -12,9 +12,6 @@
 
 
 # To-Dos
-* Merge GraphViewModel and BookViewModel in GraphScreenViewModel
-  * Merge GraphViewModelTest and BookViewModelTest in GraphScreenViewModel
-  * Move export() and load() from MainActivity to GraphScreenViewModel
 * create LoadScreen
   * create mockup of LoadScreen
     * display list of files
@@ -23,6 +20,7 @@
   * create LoadScreenViewModel
   * create LoadScreenComposeTest
   * create LoadScreen composable
+  * connect menu option in GraphScreenDrawer with LoadScreen composable (ScreenRoute)
 * add tests for FileHelper
 * Bug: export crashed app
 
