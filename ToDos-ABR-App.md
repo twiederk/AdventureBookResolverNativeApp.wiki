@@ -36,6 +36,7 @@
 
 
 # Ideas
+* SolutionScreen not access EntryScreenViewModel. Therefore the EntryScreen composable must be provided with the id of the book entry it should display to get rid of the initBookEntry() method. 
 
 
 
