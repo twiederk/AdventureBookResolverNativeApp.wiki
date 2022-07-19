@@ -22,7 +22,8 @@
   * create LoadScreen composable
   * connect menu option in GraphScreenDrawer with LoadScreen composable (ScreenRoute)
 * add tests for FileHelper
-* Bug: export crashed app
+* Bug: export crashed app, because file to export to already exists
+* Bug: book title isn't updated in GraphScreenAppBar after import of book
 
 
 
