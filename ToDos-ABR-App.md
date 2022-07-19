@@ -11,11 +11,8 @@
 
 
 # To-Dos
-* add export and import functionality
-  * rename Load to Import in app bar
-  * export saves to download directory
+* fix GameTest
 * load and save games only to internal files
-  * save game to internal files
   * create mockup of LoadScreen
     * display list of files
     * load game by touching item in list of files
