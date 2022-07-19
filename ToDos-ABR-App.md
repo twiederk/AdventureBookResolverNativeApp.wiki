@@ -24,6 +24,7 @@
   * create LoadScreenComposeTest
   * create LoadScreen composable
 * add tests for FileHelper
+* Bug: export crashed app
 
 
 
