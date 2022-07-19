@@ -21,6 +21,7 @@
     * load game by touching item in list of files
   * create LoadScreen
   * create LoadScreenViewModel
+* add tests for FileHelper
 
 
 
