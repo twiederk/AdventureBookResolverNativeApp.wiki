@@ -13,7 +13,6 @@
 # To-Dos
 * add export and import functionality
   * rename Load to Import in app bar
-  * add Export to app bar
   * export saves to download directory
 * load and save games only to internal files
   * save game to internal files
