@@ -15,6 +15,7 @@
   * rename Load to Import in app bar
   * add Export to app bar
   * export saves to download directory
+  * place divider in menu
 * load and save games only to internal files
   * save game to internal files
   * add Load option to App Bar
