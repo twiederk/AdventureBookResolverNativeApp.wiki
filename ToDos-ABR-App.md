@@ -1,16 +1,20 @@
 # Requirements
 ## Business
-* add export and import functionality
+* [DONE] add export and import functionality
 * load and save games only to internal files
 
 
 
 ## Technical
 * update dependencies
+* GraphViewModel, TraversalBookRenderer and BookViewModel are code smells
 
 
 
 # To-Dos
+* Merge GraphViewModel and BookViewModel in GraphScreenViewModel
+  * Merge GraphViewModelTest and BookViewModelTest in GraphScreenViewModel
+  * Move export() and load() from MainActivity to GraphScreenViewModel
 * create LoadScreen
   * create mockup of LoadScreen
     * display list of files
