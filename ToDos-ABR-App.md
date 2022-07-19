@@ -7,7 +7,7 @@
 
 ## Technical
 * update dependencies
-* GraphViewModel, TraversalBookRenderer and BookViewModel are code smells
+* [DONE] GraphViewModel and BookViewModel are code smells
 
 
 
@@ -27,7 +27,6 @@
 
 
 
-
 # Know-How
 * [Data and file storage overview](https://developer.android.com/training/data-storage)
 * [Access app-specific files](https://developer.android.com/training/data-storage/app-specific)
@@ -36,7 +35,7 @@
 
 
 # Ideas
-* SolutionScreen not access EntryScreenViewModel. Therefore the EntryScreen composable must be provided with the id of the book entry it should display to get rid of the initBookEntry() method. 
+* SolutionScreen not access EntryScreenViewModel. Therefore the EntryScreen composable must be provided with the id of the book entry it should display to get rid of the initBookEntry() method
 
 
 
