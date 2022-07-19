@@ -22,8 +22,6 @@
   * create LoadScreen composable
   * connect menu option in GraphScreenDrawer with LoadScreen composable (ScreenRoute)
 * add tests for FileHelper
-* Bug: export crashed app, because file to export to already exists
-* Bug: book title isn't updated in GraphScreenAppBar after import of book
 
 
 
@@ -36,6 +34,7 @@
 
 # Ideas
 * SolutionScreen not access EntryScreenViewModel. Therefore the EntryScreen composable must be provided with the id of the book entry it should display to get rid of the initBookEntry() method
-
+* Bug: book title isn't updated in GraphScreenAppBar after import of book
+* Bug: export crashed app when file to export to already exists
 
 
