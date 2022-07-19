@@ -11,13 +11,14 @@
 
 
 # To-Dos
-* fix GameTest
-* load and save games only to internal files
+* create LoadScreen
   * create mockup of LoadScreen
     * display list of files
     * load game by touching item in list of files
-  * create LoadScreen
+  * create LoadScreenViewModelTest
   * create LoadScreenViewModel
+  * create LoadScreenComposeTest
+  * create LoadScreen composable
 * add tests for FileHelper
 
 
