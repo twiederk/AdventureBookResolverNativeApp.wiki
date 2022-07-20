@@ -13,9 +13,6 @@
 
 # To-Dos
 * create LoadScreen
-  * create mockup of LoadScreen
-    * display list of files
-    * load game by touching item in list of files
   * create LoadScreenViewModelTest
   * create LoadScreenViewModel
   * create LoadScreenComposeTest
