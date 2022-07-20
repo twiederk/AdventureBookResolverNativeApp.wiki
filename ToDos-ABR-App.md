@@ -14,6 +14,7 @@
 # To-Dos
 * create LoadScreen
   * create LoadScreenViewModelTest
+    * implement delete file
   * create LoadScreenViewModel
   * create LoadScreenComposeTest
   * create LoadScreen composable
