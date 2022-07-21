@@ -14,7 +14,7 @@
 # To-Dos
 * create LoadScreen
   * improve layout of FileCard
-  * implement onClick => load file
+  * implement onClick => load file & **go back to GraphScreen**
   * implemente delete (trash can) => delete file
 * add tests for FileHelper
 * export crashes when file already exists
