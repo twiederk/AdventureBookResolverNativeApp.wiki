@@ -13,13 +13,12 @@
 
 # To-Dos
 * create LoadScreen
-  * create LoadScreenViewModelTest
-    * implement delete file
-  * create LoadScreenViewModel
   * create LoadScreenComposeTest
   * create LoadScreen composable
   * connect menu option in GraphScreenDrawer with LoadScreen composable (ScreenRoute)
 * add tests for FileHelper
+* export crashes when file already exists
+  * Export: schnee_<datetime>.abr
 
 
 
