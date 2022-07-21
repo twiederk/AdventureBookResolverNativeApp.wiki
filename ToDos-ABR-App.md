@@ -13,9 +13,9 @@
 
 # To-Dos
 * create LoadScreen
-  * create LoadScreenComposeTest
-  * create LoadScreen composable
-  * connect menu option in GraphScreenDrawer with LoadScreen composable (ScreenRoute)
+  * improve layout of FileCard
+  * implement onClick => load file
+  * implemente delete (trash can) => delete file
 * add tests for FileHelper
 * export crashes when file already exists
   * Export: schnee_<datetime>.abr
