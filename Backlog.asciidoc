@@ -1,5 +1,7 @@
 = Architecture
 
+* SolutionScreen not access EntryScreenViewModel. Therefore the EntryScreen composable must be provided with the id of the book entry it should display to get rid of the initBookEntry() method
+* Bug: book title isn't updated in GraphScreenAppBar after import of book
 * each entry should store things which are required and these requirements should point to the entries where to find them
 * improve coverage (different analyse profiles, jacoco and instrumented tests)
 * move all screens to screen package
