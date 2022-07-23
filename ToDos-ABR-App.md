@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* create LoadScreen
-  * implement onClick => load file & **go back to GraphScreen**
 * add tests for FileHelper
 * export crashes when file already exists
   * Export: schnee_<datetime>.abr
