@@ -13,8 +13,6 @@
 
 # To-Dos
 * add tests for FileHelper
-* export crashes when file already exists
-  * Export: schnee_<datetime>.abr
 
 
 
