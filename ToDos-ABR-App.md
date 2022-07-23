@@ -6,12 +6,13 @@
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 * [DONE] GraphViewModel and BookViewModel are code smells
 
 
 
 # To-Dos
+* DoD
 
 
 
