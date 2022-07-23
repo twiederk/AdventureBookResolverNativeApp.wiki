@@ -8,7 +8,6 @@
 
 
 # To-Dos
-* DoD
 
 
 
