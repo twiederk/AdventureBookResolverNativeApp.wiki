@@ -24,8 +24,6 @@
 
 
 # Ideas
-* SolutionScreen not access EntryScreenViewModel. Therefore the EntryScreen composable must be provided with the id of the book entry it should display to get rid of the initBookEntry() method
-* Bug: book title isn't updated in GraphScreenAppBar after import of book
-* Bug: export crashed app when file to export to already exists
+
 
 
