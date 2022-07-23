@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] add export and import functionality
-* load and save games only to internal files
+* [DONE] load and save games only to internal files
 
 
 
