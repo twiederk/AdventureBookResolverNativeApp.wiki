@@ -19,6 +19,7 @@
 
 
 = GraphScreen
+* display current zoom next to zoom icon
 * touch on entry on graph opens EntryScreen
 * undo for last move
 * move all private methods of MainActivity to ViewModel
