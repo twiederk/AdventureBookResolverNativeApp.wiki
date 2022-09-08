@@ -1,4 +1,4 @@
-# Verson 5.6.0 (23.07.2022)
+# Version 5.6.0 (23.07.2022)
 * Added load and save to internal files only
 * Added export and import functionality
 
